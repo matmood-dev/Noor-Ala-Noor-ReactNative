@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "name": "Bahrain / Manama",
+    "timezone": "Asia/Bahrain",
+    "notes": "Sunni display uses Fajr, Shorooq, Dhuhr, Asr, Maghrib, Isha."
+  },
+  "days": {
+    "2025-09-02": {
+      "Day": "الثلاثاء",
+      "hijry": "9 ربيع الأول 1447",
+      "Fajr": "04:05",
+      "Shorooq": "05:20",
+      "Dhuhr": "11:42",
+      "Asr": "15:12",
+      "Maghrib": "18:09",
+      "Isha": "19:28"
+    },
+    "2025-09-03": {
+      "Day": "الأربعاء",
+      "hijry": "10 ربيع الأول 1447",
+      "Fajr": "04:06",
+      "Shorooq": "05:21",
+      "Dhuhr": "11:42",
+      "Asr": "15:11",
+      "Maghrib": "18:08",
+      "Isha": "19:27"
+    },
+    "default": {
+      "Fajr": "04:15",
+      "Shorooq": "05:25",
+      "Dhuhr": "11:45",
+      "Asr": "15:15",
+      "Maghrib": "18:05",
+      "Isha": "19:25"
+    }
+  }
+}

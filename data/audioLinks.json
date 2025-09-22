@@ -1,0 +1,4723 @@
+[
+  {
+    "id": "ar.kazemi",
+    "name": "عامر الكاظمي",
+    "baseUrl": "https://nooralquranapikadumi.netlify.app/kadumi",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapikadumi.netlify.app/kadumi/surah016.mp3"
+      }
+    ]
+  },
+  {
+    "id": "ar.mrashad",
+    "name": "محمد رشاد الشريف",
+    "baseUrl": "https://nooralquranapimrashad.netlify.app/mrashad",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/016.mp3"
+      },
+      {
+        "number": 17,
+        "name": "الإسراء",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/017.mp3"
+      },
+      {
+        "number": 18,
+        "name": "الكهف",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/018.mp3"
+      },
+      {
+        "number": 19,
+        "name": "مريم",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/019.mp3"
+      },
+      {
+        "number": 20,
+        "name": "طه",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/020.mp3"
+      },
+      {
+        "number": 21,
+        "name": "الأنبياء",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/021.mp3"
+      },
+      {
+        "number": 22,
+        "name": "الحج",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/022.mp3"
+      },
+      {
+        "number": 23,
+        "name": "المؤمنون",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/023.mp3"
+      },
+      {
+        "number": 24,
+        "name": "النور",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/024.mp3"
+      },
+      {
+        "number": 25,
+        "name": "الفرقان",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/025.mp3"
+      },
+      {
+        "number": 26,
+        "name": "الشعراء",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/026.mp3"
+      },
+      {
+        "number": 27,
+        "name": "النمل",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/027.mp3"
+      },
+      {
+        "number": 28,
+        "name": "القصص",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/028.mp3"
+      },
+      {
+        "number": 29,
+        "name": "العنكبوت",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/029.mp3"
+      },
+      {
+        "number": 30,
+        "name": "الروم",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/030.mp3"
+      },
+      {
+        "number": 31,
+        "name": "لقمان",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/031.mp3"
+      },
+      {
+        "number": 32,
+        "name": "السجدة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/032.mp3"
+      },
+      {
+        "number": 33,
+        "name": "الأحزاب",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/033.mp3"
+      },
+      {
+        "number": 34,
+        "name": "سبإ",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/034.mp3"
+      },
+      {
+        "number": 35,
+        "name": "فاطر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/035.mp3"
+      },
+      {
+        "number": 36,
+        "name": "يس",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/036.mp3"
+      },
+      {
+        "number": 37,
+        "name": "الصافات",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/037.mp3"
+      },
+      {
+        "number": 38,
+        "name": "ص",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/038.mp3"
+      },
+      {
+        "number": 39,
+        "name": "الزمر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/039.mp3"
+      },
+      {
+        "number": 40,
+        "name": "غافر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/040.mp3"
+      },
+      {
+        "number": 41,
+        "name": "فصلت",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/041.mp3"
+      },
+      {
+        "number": 42,
+        "name": "الشورى",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/042.mp3"
+      },
+      {
+        "number": 43,
+        "name": "الزخرف",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/043.mp3"
+      },
+      {
+        "number": 44,
+        "name": "الدخان",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/044.mp3"
+      },
+      {
+        "number": 45,
+        "name": "الجاثية",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/045.mp3"
+      },
+      {
+        "number": 46,
+        "name": "الأحقاف",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/046.mp3"
+      },
+      {
+        "number": 47,
+        "name": "محمد",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/047.mp3"
+      },
+      {
+        "number": 48,
+        "name": "الفتح",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/048.mp3"
+      },
+      {
+        "number": 49,
+        "name": "الحجرات",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/049.mp3"
+      },
+      {
+        "number": 50,
+        "name": "ق",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/050.mp3"
+      },
+      {
+        "number": 51,
+        "name": "الذاريات",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/051.mp3"
+      },
+      {
+        "number": 52,
+        "name": "الطور",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/052.mp3"
+      },
+      {
+        "number": 53,
+        "name": "النجم",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/053.mp3"
+      },
+      {
+        "number": 54,
+        "name": "القمر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/054.mp3"
+      },
+      {
+        "number": 55,
+        "name": "الرحمن",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/055.mp3"
+      },
+      {
+        "number": 56,
+        "name": "الواقعة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/056.mp3"
+      },
+      {
+        "number": 57,
+        "name": "الحديد",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/057.mp3"
+      },
+      {
+        "number": 58,
+        "name": "المجادلة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/058.mp3"
+      },
+      {
+        "number": 59,
+        "name": "الحشر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/059.mp3"
+      },
+      {
+        "number": 60,
+        "name": "الممتحنة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/060.mp3"
+      },
+      {
+        "number": 61,
+        "name": "الصف",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/061.mp3"
+      },
+      {
+        "number": 62,
+        "name": "الجمعة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/062.mp3"
+      },
+      {
+        "number": 63,
+        "name": "المنافقون",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/063.mp3"
+      },
+      {
+        "number": 64,
+        "name": "التغابن",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/064.mp3"
+      },
+      {
+        "number": 65,
+        "name": "الطلاق",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/065.mp3"
+      },
+      {
+        "number": 66,
+        "name": "التحريم",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/066.mp3"
+      },
+      {
+        "number": 67,
+        "name": "الملك",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/067.mp3"
+      },
+      {
+        "number": 68,
+        "name": "القلم",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/068.mp3"
+      },
+      {
+        "number": 69,
+        "name": "الحاقة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/069.mp3"
+      },
+      {
+        "number": 70,
+        "name": "المعارج",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/070.mp3"
+      },
+      {
+        "number": 71,
+        "name": "نوح",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/071.mp3"
+      },
+      {
+        "number": 72,
+        "name": "الجن",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/072.mp3"
+      },
+      {
+        "number": 73,
+        "name": "المزمل",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/073.mp3"
+      },
+      {
+        "number": 74,
+        "name": "المدثر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/074.mp3"
+      },
+      {
+        "number": 75,
+        "name": "القيامة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/075.mp3"
+      },
+      {
+        "number": 76,
+        "name": "الإنسان",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/076.mp3"
+      },
+      {
+        "number": 77,
+        "name": "المرسلات",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/077.mp3"
+      },
+      {
+        "number": 78,
+        "name": "النبأ",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/078.mp3"
+      },
+      {
+        "number": 79,
+        "name": "النازعات",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/079.mp3"
+      },
+      {
+        "number": 80,
+        "name": "عبس",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/080.mp3"
+      },
+      {
+        "number": 81,
+        "name": "التكوير",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/081.mp3"
+      },
+      {
+        "number": 82,
+        "name": "الانفطار",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/082.mp3"
+      },
+      {
+        "number": 83,
+        "name": "المطففين",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/083.mp3"
+      },
+      {
+        "number": 84,
+        "name": "الانشقاق",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/084.mp3"
+      },
+      {
+        "number": 85,
+        "name": "البروج",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/085.mp3"
+      },
+      {
+        "number": 86,
+        "name": "الطارق",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/086.mp3"
+      },
+      {
+        "number": 87,
+        "name": "الأعلى",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/087.mp3"
+      },
+      {
+        "number": 88,
+        "name": "الغاشية",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/088.mp3"
+      },
+      {
+        "number": 89,
+        "name": "الفجر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/089.mp3"
+      },
+      {
+        "number": 90,
+        "name": "البلد",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/090.mp3"
+      },
+      {
+        "number": 91,
+        "name": "الشمس",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/091.mp3"
+      },
+      {
+        "number": 92,
+        "name": "الليل",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/092.mp3"
+      },
+      {
+        "number": 93,
+        "name": "الضحى",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/093.mp3"
+      },
+      {
+        "number": 94,
+        "name": "الشرح",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/094.mp3"
+      },
+      {
+        "number": 95,
+        "name": "التين",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/095.mp3"
+      },
+      {
+        "number": 96,
+        "name": "العلق",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/096.mp3"
+      },
+      {
+        "number": 97,
+        "name": "القدر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/097.mp3"
+      },
+      {
+        "number": 98,
+        "name": "البينة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/098.mp3"
+      },
+      {
+        "number": 99,
+        "name": "الزلزلة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/099.mp3"
+      },
+      {
+        "number": 100,
+        "name": "العاديات",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/100.mp3"
+      },
+      {
+        "number": 101,
+        "name": "القارعة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/101.mp3"
+      },
+      {
+        "number": 102,
+        "name": "التكاثر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/102.mp3"
+      },
+      {
+        "number": 103,
+        "name": "العصر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/103.mp3"
+      },
+      {
+        "number": 104,
+        "name": "الهمزة",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/104.mp3"
+      },
+      {
+        "number": 105,
+        "name": "الفيل",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/105.mp3"
+      },
+      {
+        "number": 106,
+        "name": "قريش",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/106.mp3"
+      },
+      {
+        "number": 107,
+        "name": "الماعون",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/107.mp3"
+      },
+      {
+        "number": 108,
+        "name": "الكوثر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/108.mp3"
+      },
+      {
+        "number": 109,
+        "name": "الكافرون",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/109.mp3"
+      },
+      {
+        "number": 110,
+        "name": "النصر",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/110.mp3"
+      },
+      {
+        "number": 111,
+        "name": "المسد",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/111.mp3"
+      },
+      {
+        "number": 112,
+        "name": "الإخلاص",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/112.mp3"
+      },
+      {
+        "number": 113,
+        "name": "الفلق",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/113.mp3"
+      },
+      {
+        "number": 114,
+        "name": "الناس",
+        "url": "https://nooralquranapimrashad.netlify.app/mrashad/114.mp3"
+      }
+    ]
+  },
+  {
+    "id": "ar.minshawi",
+    "name": "محمد المنشاوي",
+    "baseUrl": "https://nooralquranapiminshawi.netlify.app/minshawi",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/016.mp3"
+      },
+      {
+        "number": 17,
+        "name": "الإسراء",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/017.mp3"
+      },
+      {
+        "number": 18,
+        "name": "الكهف",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/018.mp3"
+      },
+      {
+        "number": 19,
+        "name": "مريم",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/019.mp3"
+      },
+      {
+        "number": 20,
+        "name": "طه",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/020.mp3"
+      },
+      {
+        "number": 21,
+        "name": "الأنبياء",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/021.mp3"
+      },
+      {
+        "number": 22,
+        "name": "الحج",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/022.mp3"
+      },
+      {
+        "number": 23,
+        "name": "المؤمنون",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/023.mp3"
+      },
+      {
+        "number": 24,
+        "name": "النور",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/024.mp3"
+      },
+      {
+        "number": 25,
+        "name": "الفرقان",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/025.mp3"
+      },
+      {
+        "number": 26,
+        "name": "الشعراء",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/026.mp3"
+      },
+      {
+        "number": 27,
+        "name": "النمل",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/027.mp3"
+      },
+      {
+        "number": 28,
+        "name": "القصص",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/028.mp3"
+      },
+      {
+        "number": 29,
+        "name": "العنكبوت",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/029.mp3"
+      },
+      {
+        "number": 30,
+        "name": "الروم",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/030.mp3"
+      },
+      {
+        "number": 31,
+        "name": "لقمان",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/031.mp3"
+      },
+      {
+        "number": 32,
+        "name": "السجدة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/032.mp3"
+      },
+      {
+        "number": 33,
+        "name": "الأحزاب",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/033.mp3"
+      },
+      {
+        "number": 34,
+        "name": "سبإ",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/034.mp3"
+      },
+      {
+        "number": 35,
+        "name": "فاطر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/035.mp3"
+      },
+      {
+        "number": 36,
+        "name": "يس",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/036.mp3"
+      },
+      {
+        "number": 37,
+        "name": "الصافات",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/037.mp3"
+      },
+      {
+        "number": 38,
+        "name": "ص",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/038.mp3"
+      },
+      {
+        "number": 39,
+        "name": "الزمر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/039.mp3"
+      },
+      {
+        "number": 40,
+        "name": "غافر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/040.mp3"
+      },
+      {
+        "number": 41,
+        "name": "فصلت",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/041.mp3"
+      },
+      {
+        "number": 42,
+        "name": "الشورى",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/042.mp3"
+      },
+      {
+        "number": 43,
+        "name": "الزخرف",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/043.mp3"
+      },
+      {
+        "number": 44,
+        "name": "الدخان",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/044.mp3"
+      },
+      {
+        "number": 45,
+        "name": "الجاثية",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/045.mp3"
+      },
+      {
+        "number": 46,
+        "name": "الأحقاف",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/046.mp3"
+      },
+      {
+        "number": 47,
+        "name": "محمد",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/047.mp3"
+      },
+      {
+        "number": 48,
+        "name": "الفتح",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/048.mp3"
+      },
+      {
+        "number": 49,
+        "name": "الحجرات",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/049.mp3"
+      },
+      {
+        "number": 50,
+        "name": "ق",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/050.mp3"
+      },
+      {
+        "number": 51,
+        "name": "الذاريات",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/051.mp3"
+      },
+      {
+        "number": 52,
+        "name": "الطور",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/052.mp3"
+      },
+      {
+        "number": 53,
+        "name": "النجم",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/053.mp3"
+      },
+      {
+        "number": 54,
+        "name": "القمر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/054.mp3"
+      },
+      {
+        "number": 55,
+        "name": "الرحمن",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/055.mp3"
+      },
+      {
+        "number": 56,
+        "name": "الواقعة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/056.mp3"
+      },
+      {
+        "number": 57,
+        "name": "الحديد",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/057.mp3"
+      },
+      {
+        "number": 58,
+        "name": "المجادلة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/058.mp3"
+      },
+      {
+        "number": 59,
+        "name": "الحشر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/059.mp3"
+      },
+      {
+        "number": 60,
+        "name": "الممتحنة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/060.mp3"
+      },
+      {
+        "number": 61,
+        "name": "الصف",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/061.mp3"
+      },
+      {
+        "number": 62,
+        "name": "الجمعة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/062.mp3"
+      },
+      {
+        "number": 63,
+        "name": "المنافقون",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/063.mp3"
+      },
+      {
+        "number": 64,
+        "name": "التغابن",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/064.mp3"
+      },
+      {
+        "number": 65,
+        "name": "الطلاق",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/065.mp3"
+      },
+      {
+        "number": 66,
+        "name": "التحريم",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/066.mp3"
+      },
+      {
+        "number": 67,
+        "name": "الملك",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/067.mp3"
+      },
+      {
+        "number": 68,
+        "name": "القلم",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/068.mp3"
+      },
+      {
+        "number": 69,
+        "name": "الحاقة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/069.mp3"
+      },
+      {
+        "number": 70,
+        "name": "المعارج",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/070.mp3"
+      },
+      {
+        "number": 71,
+        "name": "نوح",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/071.mp3"
+      },
+      {
+        "number": 72,
+        "name": "الجن",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/072.mp3"
+      },
+      {
+        "number": 73,
+        "name": "المزمل",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/073.mp3"
+      },
+      {
+        "number": 74,
+        "name": "المدثر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/074.mp3"
+      },
+      {
+        "number": 75,
+        "name": "القيامة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/075.mp3"
+      },
+      {
+        "number": 76,
+        "name": "الإنسان",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/076.mp3"
+      },
+      {
+        "number": 77,
+        "name": "المرسلات",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/077.mp3"
+      },
+      {
+        "number": 78,
+        "name": "النبأ",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/078.mp3"
+      },
+      {
+        "number": 79,
+        "name": "النازعات",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/079.mp3"
+      },
+      {
+        "number": 80,
+        "name": "عبس",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/080.mp3"
+      },
+      {
+        "number": 81,
+        "name": "التكوير",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/081.mp3"
+      },
+      {
+        "number": 82,
+        "name": "الانفطار",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/082.mp3"
+      },
+      {
+        "number": 83,
+        "name": "المطففين",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/083.mp3"
+      },
+      {
+        "number": 84,
+        "name": "الانشقاق",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/084.mp3"
+      },
+      {
+        "number": 85,
+        "name": "البروج",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/085.mp3"
+      },
+      {
+        "number": 86,
+        "name": "الطارق",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/086.mp3"
+      },
+      {
+        "number": 87,
+        "name": "الأعلى",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/087.mp3"
+      },
+      {
+        "number": 88,
+        "name": "الغاشية",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/088.mp3"
+      },
+      {
+        "number": 89,
+        "name": "الفجر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/089.mp3"
+      },
+      {
+        "number": 90,
+        "name": "البلد",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/090.mp3"
+      },
+      {
+        "number": 91,
+        "name": "الشمس",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/091.mp3"
+      },
+      {
+        "number": 92,
+        "name": "الليل",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/092.mp3"
+      },
+      {
+        "number": 93,
+        "name": "الضحى",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/093.mp3"
+      },
+      {
+        "number": 94,
+        "name": "الشرح",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/094.mp3"
+      },
+      {
+        "number": 95,
+        "name": "التين",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/095.mp3"
+      },
+      {
+        "number": 96,
+        "name": "العلق",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/096.mp3"
+      },
+      {
+        "number": 97,
+        "name": "القدر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/097.mp3"
+      },
+      {
+        "number": 98,
+        "name": "البينة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/098.mp3"
+      },
+      {
+        "number": 99,
+        "name": "الزلزلة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/099.mp3"
+      },
+      {
+        "number": 100,
+        "name": "العاديات",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/100.mp3"
+      },
+      {
+        "number": 101,
+        "name": "القارعة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/101.mp3"
+      },
+      {
+        "number": 102,
+        "name": "التكاثر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/102.mp3"
+      },
+      {
+        "number": 103,
+        "name": "العصر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/103.mp3"
+      },
+      {
+        "number": 104,
+        "name": "الهمزة",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/104.mp3"
+      },
+      {
+        "number": 105,
+        "name": "الفيل",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/105.mp3"
+      },
+      {
+        "number": 106,
+        "name": "قريش",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/106.mp3"
+      },
+      {
+        "number": 107,
+        "name": "الماعون",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/107.mp3"
+      },
+      {
+        "number": 108,
+        "name": "الكوثر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/108.mp3"
+      },
+      {
+        "number": 109,
+        "name": "الكافرون",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/109.mp3"
+      },
+      {
+        "number": 110,
+        "name": "النصر",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/110.mp3"
+      },
+      {
+        "number": 111,
+        "name": "المسد",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/111.mp3"
+      },
+      {
+        "number": 112,
+        "name": "الإخلاص",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/112.mp3"
+      },
+      {
+        "number": 113,
+        "name": "الفلق",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/113.mp3"
+      },
+      {
+        "number": 114,
+        "name": "الناس",
+        "url": "https://nooralquranapiminshawi.netlify.app/minshawi/114.mp3"
+      }
+    ]
+  },
+  {
+    "id": "ar.kjalil",
+    "name": "خالد الجليل",
+    "baseUrl": "https://nooralquranapikjalil.netlify.app/kjalil",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/016.mp3"
+      },
+      {
+        "number": 17,
+        "name": "الإسراء",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/017.mp3"
+      },
+      {
+        "number": 18,
+        "name": "الكهف",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/018.mp3"
+      },
+      {
+        "number": 19,
+        "name": "مريم",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/019.mp3"
+      },
+      {
+        "number": 20,
+        "name": "طه",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/020.mp3"
+      },
+      {
+        "number": 21,
+        "name": "الأنبياء",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/021.mp3"
+      },
+      {
+        "number": 22,
+        "name": "الحج",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/022.mp3"
+      },
+      {
+        "number": 23,
+        "name": "المؤمنون",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/023.mp3"
+      },
+      {
+        "number": 24,
+        "name": "النور",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/024.mp3"
+      },
+      {
+        "number": 25,
+        "name": "الفرقان",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/025.mp3"
+      },
+      {
+        "number": 26,
+        "name": "الشعراء",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/026.mp3"
+      },
+      {
+        "number": 27,
+        "name": "النمل",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/027.mp3"
+      },
+      {
+        "number": 28,
+        "name": "القصص",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/028.mp3"
+      },
+      {
+        "number": 29,
+        "name": "العنكبوت",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/029.mp3"
+      },
+      {
+        "number": 30,
+        "name": "الروم",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/030.mp3"
+      },
+      {
+        "number": 31,
+        "name": "لقمان",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/031.mp3"
+      },
+      {
+        "number": 32,
+        "name": "السجدة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/032.mp3"
+      },
+      {
+        "number": 33,
+        "name": "الأحزاب",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/033.mp3"
+      },
+      {
+        "number": 34,
+        "name": "سبإ",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/034.mp3"
+      },
+      {
+        "number": 35,
+        "name": "فاطر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/035.mp3"
+      },
+      {
+        "number": 36,
+        "name": "يس",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/036.mp3"
+      },
+      {
+        "number": 37,
+        "name": "الصافات",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/037.mp3"
+      },
+      {
+        "number": 38,
+        "name": "ص",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/038.mp3"
+      },
+      {
+        "number": 39,
+        "name": "الزمر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/039.mp3"
+      },
+      {
+        "number": 40,
+        "name": "غافر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/040.mp3"
+      },
+      {
+        "number": 41,
+        "name": "فصلت",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/041.mp3"
+      },
+      {
+        "number": 42,
+        "name": "الشورى",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/042.mp3"
+      },
+      {
+        "number": 43,
+        "name": "الزخرف",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/043.mp3"
+      },
+      {
+        "number": 44,
+        "name": "الدخان",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/044.mp3"
+      },
+      {
+        "number": 45,
+        "name": "الجاثية",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/045.mp3"
+      },
+      {
+        "number": 46,
+        "name": "الأحقاف",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/046.mp3"
+      },
+      {
+        "number": 47,
+        "name": "محمد",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/047.mp3"
+      },
+      {
+        "number": 48,
+        "name": "الفتح",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/048.mp3"
+      },
+      {
+        "number": 49,
+        "name": "الحجرات",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/049.mp3"
+      },
+      {
+        "number": 50,
+        "name": "ق",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/050.mp3"
+      },
+      {
+        "number": 51,
+        "name": "الذاريات",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/051.mp3"
+      },
+      {
+        "number": 52,
+        "name": "الطور",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/052.mp3"
+      },
+      {
+        "number": 53,
+        "name": "النجم",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/053.mp3"
+      },
+      {
+        "number": 54,
+        "name": "القمر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/054.mp3"
+      },
+      {
+        "number": 55,
+        "name": "الرحمن",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/055.mp3"
+      },
+      {
+        "number": 56,
+        "name": "الواقعة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/056.mp3"
+      },
+      {
+        "number": 57,
+        "name": "الحديد",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/057.mp3"
+      },
+      {
+        "number": 58,
+        "name": "المجادلة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/058.mp3"
+      },
+      {
+        "number": 59,
+        "name": "الحشر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/059.mp3"
+      },
+      {
+        "number": 60,
+        "name": "الممتحنة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/060.mp3"
+      },
+      {
+        "number": 61,
+        "name": "الصف",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/061.mp3"
+      },
+      {
+        "number": 62,
+        "name": "الجمعة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/062.mp3"
+      },
+      {
+        "number": 63,
+        "name": "المنافقون",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/063.mp3"
+      },
+      {
+        "number": 64,
+        "name": "التغابن",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/064.mp3"
+      },
+      {
+        "number": 65,
+        "name": "الطلاق",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/065.mp3"
+      },
+      {
+        "number": 66,
+        "name": "التحريم",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/066.mp3"
+      },
+      {
+        "number": 67,
+        "name": "الملك",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/067.mp3"
+      },
+      {
+        "number": 68,
+        "name": "القلم",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/068.mp3"
+      },
+      {
+        "number": 69,
+        "name": "الحاقة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/069.mp3"
+      },
+      {
+        "number": 70,
+        "name": "المعارج",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/070.mp3"
+      },
+      {
+        "number": 71,
+        "name": "نوح",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/071.mp3"
+      },
+      {
+        "number": 72,
+        "name": "الجن",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/072.mp3"
+      },
+      {
+        "number": 73,
+        "name": "المزمل",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/073.mp3"
+      },
+      {
+        "number": 74,
+        "name": "المدثر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/074.mp3"
+      },
+      {
+        "number": 75,
+        "name": "القيامة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/075.mp3"
+      },
+      {
+        "number": 76,
+        "name": "الإنسان",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/076.mp3"
+      },
+      {
+        "number": 77,
+        "name": "المرسلات",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/077.mp3"
+      },
+      {
+        "number": 78,
+        "name": "النبأ",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/078.mp3"
+      },
+      {
+        "number": 79,
+        "name": "النازعات",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/079.mp3"
+      },
+      {
+        "number": 80,
+        "name": "عبس",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/080.mp3"
+      },
+      {
+        "number": 81,
+        "name": "التكوير",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/081.mp3"
+      },
+      {
+        "number": 82,
+        "name": "الانفطار",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/082.mp3"
+      },
+      {
+        "number": 83,
+        "name": "المطففين",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/083.mp3"
+      },
+      {
+        "number": 84,
+        "name": "الانشقاق",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/084.mp3"
+      },
+      {
+        "number": 85,
+        "name": "البروج",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/085.mp3"
+      },
+      {
+        "number": 86,
+        "name": "الطارق",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/086.mp3"
+      },
+      {
+        "number": 87,
+        "name": "الأعلى",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/087.mp3"
+      },
+      {
+        "number": 88,
+        "name": "الغاشية",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/088.mp3"
+      },
+      {
+        "number": 89,
+        "name": "الفجر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/089.mp3"
+      },
+      {
+        "number": 90,
+        "name": "البلد",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/090.mp3"
+      },
+      {
+        "number": 91,
+        "name": "الشمس",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/091.mp3"
+      },
+      {
+        "number": 92,
+        "name": "الليل",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/092.mp3"
+      },
+      {
+        "number": 93,
+        "name": "الضحى",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/093.mp3"
+      },
+      {
+        "number": 94,
+        "name": "الشرح",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/094.mp3"
+      },
+      {
+        "number": 95,
+        "name": "التين",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/095.mp3"
+      },
+      {
+        "number": 96,
+        "name": "العلق",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/096.mp3"
+      },
+      {
+        "number": 97,
+        "name": "القدر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/097.mp3"
+      },
+      {
+        "number": 98,
+        "name": "البينة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/098.mp3"
+      },
+      {
+        "number": 99,
+        "name": "الزلزلة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/099.mp3"
+      },
+      {
+        "number": 100,
+        "name": "العاديات",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/100.mp3"
+      },
+      {
+        "number": 101,
+        "name": "القارعة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/101.mp3"
+      },
+      {
+        "number": 102,
+        "name": "التكاثر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/102.mp3"
+      },
+      {
+        "number": 103,
+        "name": "العصر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/103.mp3"
+      },
+      {
+        "number": 104,
+        "name": "الهمزة",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/104.mp3"
+      },
+      {
+        "number": 105,
+        "name": "الفيل",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/105.mp3"
+      },
+      {
+        "number": 106,
+        "name": "قريش",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/106.mp3"
+      },
+      {
+        "number": 107,
+        "name": "الماعون",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/107.mp3"
+      },
+      {
+        "number": 108,
+        "name": "الكوثر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/108.mp3"
+      },
+      {
+        "number": 109,
+        "name": "الكافرون",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/109.mp3"
+      },
+      {
+        "number": 110,
+        "name": "النصر",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/110.mp3"
+      },
+      {
+        "number": 111,
+        "name": "المسد",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/111.mp3"
+      },
+      {
+        "number": 112,
+        "name": "الإخلاص",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/112.mp3"
+      },
+      {
+        "number": 113,
+        "name": "الفلق",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/113.mp3"
+      },
+      {
+        "number": 114,
+        "name": "الناس",
+        "url": "https://nooralquranapikjalil.netlify.app/kjalil/114.mp3"
+      }
+    ]
+  },
+  {
+    "id": "ar.maher",
+    "name": "ماهر المعيقلي",
+    "baseUrl": "https://nooralquranapimaher.netlify.app/maher",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapimaher.netlify.app/maher/003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapimaher.netlify.app/maher/004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapimaher.netlify.app/maher/006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapimaher.netlify.app/maher/007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapimaher.netlify.app/maher/008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapimaher.netlify.app/maher/010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapimaher.netlify.app/maher/011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapimaher.netlify.app/maher/012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapimaher.netlify.app/maher/013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapimaher.netlify.app/maher/014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapimaher.netlify.app/maher/016.mp3"
+      },
+      {
+        "number": 17,
+        "name": "الإسراء",
+        "url": "https://nooralquranapimaher.netlify.app/maher/017.mp3"
+      },
+      {
+        "number": 18,
+        "name": "الكهف",
+        "url": "https://nooralquranapimaher.netlify.app/maher/018.mp3"
+      },
+      {
+        "number": 19,
+        "name": "مريم",
+        "url": "https://nooralquranapimaher.netlify.app/maher/019.mp3"
+      },
+      {
+        "number": 20,
+        "name": "طه",
+        "url": "https://nooralquranapimaher.netlify.app/maher/020.mp3"
+      },
+      {
+        "number": 21,
+        "name": "الأنبياء",
+        "url": "https://nooralquranapimaher.netlify.app/maher/021.mp3"
+      },
+      {
+        "number": 22,
+        "name": "الحج",
+        "url": "https://nooralquranapimaher.netlify.app/maher/022.mp3"
+      },
+      {
+        "number": 23,
+        "name": "المؤمنون",
+        "url": "https://nooralquranapimaher.netlify.app/maher/023.mp3"
+      },
+      {
+        "number": 24,
+        "name": "النور",
+        "url": "https://nooralquranapimaher.netlify.app/maher/024.mp3"
+      },
+      {
+        "number": 25,
+        "name": "الفرقان",
+        "url": "https://nooralquranapimaher.netlify.app/maher/025.mp3"
+      },
+      {
+        "number": 26,
+        "name": "الشعراء",
+        "url": "https://nooralquranapimaher.netlify.app/maher/026.mp3"
+      },
+      {
+        "number": 27,
+        "name": "النمل",
+        "url": "https://nooralquranapimaher.netlify.app/maher/027.mp3"
+      },
+      {
+        "number": 28,
+        "name": "القصص",
+        "url": "https://nooralquranapimaher.netlify.app/maher/028.mp3"
+      },
+      {
+        "number": 29,
+        "name": "العنكبوت",
+        "url": "https://nooralquranapimaher.netlify.app/maher/029.mp3"
+      },
+      {
+        "number": 30,
+        "name": "الروم",
+        "url": "https://nooralquranapimaher.netlify.app/maher/030.mp3"
+      },
+      {
+        "number": 31,
+        "name": "لقمان",
+        "url": "https://nooralquranapimaher.netlify.app/maher/031.mp3"
+      },
+      {
+        "number": 32,
+        "name": "السجدة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/032.mp3"
+      },
+      {
+        "number": 33,
+        "name": "الأحزاب",
+        "url": "https://nooralquranapimaher.netlify.app/maher/033.mp3"
+      },
+      {
+        "number": 34,
+        "name": "سبإ",
+        "url": "https://nooralquranapimaher.netlify.app/maher/034.mp3"
+      },
+      {
+        "number": 35,
+        "name": "فاطر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/035.mp3"
+      },
+      {
+        "number": 36,
+        "name": "يس",
+        "url": "https://nooralquranapimaher.netlify.app/maher/036.mp3"
+      },
+      {
+        "number": 37,
+        "name": "الصافات",
+        "url": "https://nooralquranapimaher.netlify.app/maher/037.mp3"
+      },
+      {
+        "number": 38,
+        "name": "ص",
+        "url": "https://nooralquranapimaher.netlify.app/maher/038.mp3"
+      },
+      {
+        "number": 39,
+        "name": "الزمر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/039.mp3"
+      },
+      {
+        "number": 40,
+        "name": "غافر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/040.mp3"
+      },
+      {
+        "number": 41,
+        "name": "فصلت",
+        "url": "https://nooralquranapimaher.netlify.app/maher/041.mp3"
+      },
+      {
+        "number": 42,
+        "name": "الشورى",
+        "url": "https://nooralquranapimaher.netlify.app/maher/042.mp3"
+      },
+      {
+        "number": 43,
+        "name": "الزخرف",
+        "url": "https://nooralquranapimaher.netlify.app/maher/043.mp3"
+      },
+      {
+        "number": 44,
+        "name": "الدخان",
+        "url": "https://nooralquranapimaher.netlify.app/maher/044.mp3"
+      },
+      {
+        "number": 45,
+        "name": "الجاثية",
+        "url": "https://nooralquranapimaher.netlify.app/maher/045.mp3"
+      },
+      {
+        "number": 46,
+        "name": "الأحقاف",
+        "url": "https://nooralquranapimaher.netlify.app/maher/046.mp3"
+      },
+      {
+        "number": 47,
+        "name": "محمد",
+        "url": "https://nooralquranapimaher.netlify.app/maher/047.mp3"
+      },
+      {
+        "number": 48,
+        "name": "الفتح",
+        "url": "https://nooralquranapimaher.netlify.app/maher/048.mp3"
+      },
+      {
+        "number": 49,
+        "name": "الحجرات",
+        "url": "https://nooralquranapimaher.netlify.app/maher/049.mp3"
+      },
+      {
+        "number": 50,
+        "name": "ق",
+        "url": "https://nooralquranapimaher.netlify.app/maher/050.mp3"
+      },
+      {
+        "number": 51,
+        "name": "الذاريات",
+        "url": "https://nooralquranapimaher.netlify.app/maher/051.mp3"
+      },
+      {
+        "number": 52,
+        "name": "الطور",
+        "url": "https://nooralquranapimaher.netlify.app/maher/052.mp3"
+      },
+      {
+        "number": 53,
+        "name": "النجم",
+        "url": "https://nooralquranapimaher.netlify.app/maher/053.mp3"
+      },
+      {
+        "number": 54,
+        "name": "القمر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/054.mp3"
+      },
+      {
+        "number": 55,
+        "name": "الرحمن",
+        "url": "https://nooralquranapimaher.netlify.app/maher/055.mp3"
+      },
+      {
+        "number": 56,
+        "name": "الواقعة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/056.mp3"
+      },
+      {
+        "number": 57,
+        "name": "الحديد",
+        "url": "https://nooralquranapimaher.netlify.app/maher/057.mp3"
+      },
+      {
+        "number": 58,
+        "name": "المجادلة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/058.mp3"
+      },
+      {
+        "number": 59,
+        "name": "الحشر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/059.mp3"
+      },
+      {
+        "number": 60,
+        "name": "الممتحنة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/060.mp3"
+      },
+      {
+        "number": 61,
+        "name": "الصف",
+        "url": "https://nooralquranapimaher.netlify.app/maher/061.mp3"
+      },
+      {
+        "number": 62,
+        "name": "الجمعة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/062.mp3"
+      },
+      {
+        "number": 63,
+        "name": "المنافقون",
+        "url": "https://nooralquranapimaher.netlify.app/maher/063.mp3"
+      },
+      {
+        "number": 64,
+        "name": "التغابن",
+        "url": "https://nooralquranapimaher.netlify.app/maher/064.mp3"
+      },
+      {
+        "number": 65,
+        "name": "الطلاق",
+        "url": "https://nooralquranapimaher.netlify.app/maher/065.mp3"
+      },
+      {
+        "number": 66,
+        "name": "التحريم",
+        "url": "https://nooralquranapimaher.netlify.app/maher/066.mp3"
+      },
+      {
+        "number": 67,
+        "name": "الملك",
+        "url": "https://nooralquranapimaher.netlify.app/maher/067.mp3"
+      },
+      {
+        "number": 68,
+        "name": "القلم",
+        "url": "https://nooralquranapimaher.netlify.app/maher/068.mp3"
+      },
+      {
+        "number": 69,
+        "name": "الحاقة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/069.mp3"
+      },
+      {
+        "number": 70,
+        "name": "المعارج",
+        "url": "https://nooralquranapimaher.netlify.app/maher/070.mp3"
+      },
+      {
+        "number": 71,
+        "name": "نوح",
+        "url": "https://nooralquranapimaher.netlify.app/maher/071.mp3"
+      },
+      {
+        "number": 72,
+        "name": "الجن",
+        "url": "https://nooralquranapimaher.netlify.app/maher/072.mp3"
+      },
+      {
+        "number": 73,
+        "name": "المزمل",
+        "url": "https://nooralquranapimaher.netlify.app/maher/073.mp3"
+      },
+      {
+        "number": 74,
+        "name": "المدثر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/074.mp3"
+      },
+      {
+        "number": 75,
+        "name": "القيامة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/075.mp3"
+      },
+      {
+        "number": 76,
+        "name": "الإنسان",
+        "url": "https://nooralquranapimaher.netlify.app/maher/076.mp3"
+      },
+      {
+        "number": 77,
+        "name": "المرسلات",
+        "url": "https://nooralquranapimaher.netlify.app/maher/077.mp3"
+      },
+      {
+        "number": 78,
+        "name": "النبأ",
+        "url": "https://nooralquranapimaher.netlify.app/maher/078.mp3"
+      },
+      {
+        "number": 79,
+        "name": "النازعات",
+        "url": "https://nooralquranapimaher.netlify.app/maher/079.mp3"
+      },
+      {
+        "number": 80,
+        "name": "عبس",
+        "url": "https://nooralquranapimaher.netlify.app/maher/080.mp3"
+      },
+      {
+        "number": 81,
+        "name": "التكوير",
+        "url": "https://nooralquranapimaher.netlify.app/maher/081.mp3"
+      },
+      {
+        "number": 82,
+        "name": "الانفطار",
+        "url": "https://nooralquranapimaher.netlify.app/maher/082.mp3"
+      },
+      {
+        "number": 83,
+        "name": "المطففين",
+        "url": "https://nooralquranapimaher.netlify.app/maher/083.mp3"
+      },
+      {
+        "number": 84,
+        "name": "الانشقاق",
+        "url": "https://nooralquranapimaher.netlify.app/maher/084.mp3"
+      },
+      {
+        "number": 85,
+        "name": "البروج",
+        "url": "https://nooralquranapimaher.netlify.app/maher/085.mp3"
+      },
+      {
+        "number": 86,
+        "name": "الطارق",
+        "url": "https://nooralquranapimaher.netlify.app/maher/086.mp3"
+      },
+      {
+        "number": 87,
+        "name": "الأعلى",
+        "url": "https://nooralquranapimaher.netlify.app/maher/087.mp3"
+      },
+      {
+        "number": 88,
+        "name": "الغاشية",
+        "url": "https://nooralquranapimaher.netlify.app/maher/088.mp3"
+      },
+      {
+        "number": 89,
+        "name": "الفجر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/089.mp3"
+      },
+      {
+        "number": 90,
+        "name": "البلد",
+        "url": "https://nooralquranapimaher.netlify.app/maher/090.mp3"
+      },
+      {
+        "number": 91,
+        "name": "الشمس",
+        "url": "https://nooralquranapimaher.netlify.app/maher/091.mp3"
+      },
+      {
+        "number": 92,
+        "name": "الليل",
+        "url": "https://nooralquranapimaher.netlify.app/maher/092.mp3"
+      },
+      {
+        "number": 93,
+        "name": "الضحى",
+        "url": "https://nooralquranapimaher.netlify.app/maher/093.mp3"
+      },
+      {
+        "number": 94,
+        "name": "الشرح",
+        "url": "https://nooralquranapimaher.netlify.app/maher/094.mp3"
+      },
+      {
+        "number": 95,
+        "name": "التين",
+        "url": "https://nooralquranapimaher.netlify.app/maher/095.mp3"
+      },
+      {
+        "number": 96,
+        "name": "العلق",
+        "url": "https://nooralquranapimaher.netlify.app/maher/096.mp3"
+      },
+      {
+        "number": 97,
+        "name": "القدر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/097.mp3"
+      },
+      {
+        "number": 98,
+        "name": "البينة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/098.mp3"
+      },
+      {
+        "number": 99,
+        "name": "الزلزلة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/099.mp3"
+      },
+      {
+        "number": 100,
+        "name": "العاديات",
+        "url": "https://nooralquranapimaher.netlify.app/maher/100.mp3"
+      },
+      {
+        "number": 101,
+        "name": "القارعة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/101.mp3"
+      },
+      {
+        "number": 102,
+        "name": "التكاثر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/102.mp3"
+      },
+      {
+        "number": 103,
+        "name": "العصر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/103.mp3"
+      },
+      {
+        "number": 104,
+        "name": "الهمزة",
+        "url": "https://nooralquranapimaher.netlify.app/maher/104.mp3"
+      },
+      {
+        "number": 105,
+        "name": "الفيل",
+        "url": "https://nooralquranapimaher.netlify.app/maher/105.mp3"
+      },
+      {
+        "number": 106,
+        "name": "قريش",
+        "url": "https://nooralquranapimaher.netlify.app/maher/106.mp3"
+      },
+      {
+        "number": 107,
+        "name": "الماعون",
+        "url": "https://nooralquranapimaher.netlify.app/maher/107.mp3"
+      },
+      {
+        "number": 108,
+        "name": "الكوثر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/108.mp3"
+      },
+      {
+        "number": 109,
+        "name": "الكافرون",
+        "url": "https://nooralquranapimaher.netlify.app/maher/109.mp3"
+      },
+      {
+        "number": 110,
+        "name": "النصر",
+        "url": "https://nooralquranapimaher.netlify.app/maher/110.mp3"
+      },
+      {
+        "number": 111,
+        "name": "المسد",
+        "url": "https://nooralquranapimaher.netlify.app/maher/111.mp3"
+      },
+      {
+        "number": 112,
+        "name": "الإخلاص",
+        "url": "https://nooralquranapimaher.netlify.app/maher/112.mp3"
+      },
+      {
+        "number": 113,
+        "name": "الفلق",
+        "url": "https://nooralquranapimaher.netlify.app/maher/113.mp3"
+      },
+      {
+        "number": 114,
+        "name": "الناس",
+        "url": "https://nooralquranapimaher.netlify.app/maher/114.mp3"
+      }
+    ]
+  },
+  {
+    "id": "ar.sghamdi",
+    "name": "سعد الغامدي",
+    "baseUrl": "https://nooralquranapisghamdi.netlify.app/sghamdi",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/016.mp3"
+      },
+      {
+        "number": 17,
+        "name": "الإسراء",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/017.mp3"
+      },
+      {
+        "number": 18,
+        "name": "الكهف",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/018.mp3"
+      },
+      {
+        "number": 19,
+        "name": "مريم",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/019.mp3"
+      },
+      {
+        "number": 20,
+        "name": "طه",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/020.mp3"
+      },
+      {
+        "number": 21,
+        "name": "الأنبياء",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/021.mp3"
+      },
+      {
+        "number": 22,
+        "name": "الحج",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/022.mp3"
+      },
+      {
+        "number": 23,
+        "name": "المؤمنون",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/023.mp3"
+      },
+      {
+        "number": 24,
+        "name": "النور",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/024.mp3"
+      },
+      {
+        "number": 25,
+        "name": "الفرقان",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/025.mp3"
+      },
+      {
+        "number": 26,
+        "name": "الشعراء",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/026.mp3"
+      },
+      {
+        "number": 27,
+        "name": "النمل",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/027.mp3"
+      },
+      {
+        "number": 28,
+        "name": "القصص",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/028.mp3"
+      },
+      {
+        "number": 29,
+        "name": "العنكبوت",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/029.mp3"
+      },
+      {
+        "number": 30,
+        "name": "الروم",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/030.mp3"
+      },
+      {
+        "number": 31,
+        "name": "لقمان",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/031.mp3"
+      },
+      {
+        "number": 32,
+        "name": "السجدة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/032.mp3"
+      },
+      {
+        "number": 33,
+        "name": "الأحزاب",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/033.mp3"
+      },
+      {
+        "number": 34,
+        "name": "سبإ",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/034.mp3"
+      },
+      {
+        "number": 35,
+        "name": "فاطر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/035.mp3"
+      },
+      {
+        "number": 36,
+        "name": "يس",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/036.mp3"
+      },
+      {
+        "number": 37,
+        "name": "الصافات",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/037.mp3"
+      },
+      {
+        "number": 38,
+        "name": "ص",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/038.mp3"
+      },
+      {
+        "number": 39,
+        "name": "الزمر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/039.mp3"
+      },
+      {
+        "number": 40,
+        "name": "غافر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/040.mp3"
+      },
+      {
+        "number": 41,
+        "name": "فصلت",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/041.mp3"
+      },
+      {
+        "number": 42,
+        "name": "الشورى",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/042.mp3"
+      },
+      {
+        "number": 43,
+        "name": "الزخرف",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/043.mp3"
+      },
+      {
+        "number": 44,
+        "name": "الدخان",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/044.mp3"
+      },
+      {
+        "number": 45,
+        "name": "الجاثية",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/045.mp3"
+      },
+      {
+        "number": 46,
+        "name": "الأحقاف",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/046.mp3"
+      },
+      {
+        "number": 47,
+        "name": "محمد",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/047.mp3"
+      },
+      {
+        "number": 48,
+        "name": "الفتح",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/048.mp3"
+      },
+      {
+        "number": 49,
+        "name": "الحجرات",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/049.mp3"
+      },
+      {
+        "number": 50,
+        "name": "ق",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/050.mp3"
+      },
+      {
+        "number": 51,
+        "name": "الذاريات",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/051.mp3"
+      },
+      {
+        "number": 52,
+        "name": "الطور",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/052.mp3"
+      },
+      {
+        "number": 53,
+        "name": "النجم",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/053.mp3"
+      },
+      {
+        "number": 54,
+        "name": "القمر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/054.mp3"
+      },
+      {
+        "number": 55,
+        "name": "الرحمن",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/055.mp3"
+      },
+      {
+        "number": 56,
+        "name": "الواقعة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/056.mp3"
+      },
+      {
+        "number": 57,
+        "name": "الحديد",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/057.mp3"
+      },
+      {
+        "number": 58,
+        "name": "المجادلة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/058.mp3"
+      },
+      {
+        "number": 59,
+        "name": "الحشر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/059.mp3"
+      },
+      {
+        "number": 60,
+        "name": "الممتحنة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/060.mp3"
+      },
+      {
+        "number": 61,
+        "name": "الصف",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/061.mp3"
+      },
+      {
+        "number": 62,
+        "name": "الجمعة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/062.mp3"
+      },
+      {
+        "number": 63,
+        "name": "المنافقون",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/063.mp3"
+      },
+      {
+        "number": 64,
+        "name": "التغابن",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/064.mp3"
+      },
+      {
+        "number": 65,
+        "name": "الطلاق",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/065.mp3"
+      },
+      {
+        "number": 66,
+        "name": "التحريم",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/066.mp3"
+      },
+      {
+        "number": 67,
+        "name": "الملك",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/067.mp3"
+      },
+      {
+        "number": 68,
+        "name": "القلم",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/068.mp3"
+      },
+      {
+        "number": 69,
+        "name": "الحاقة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/069.mp3"
+      },
+      {
+        "number": 70,
+        "name": "المعارج",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/070.mp3"
+      },
+      {
+        "number": 71,
+        "name": "نوح",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/071.mp3"
+      },
+      {
+        "number": 72,
+        "name": "الجن",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/072.mp3"
+      },
+      {
+        "number": 73,
+        "name": "المزمل",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/073.mp3"
+      },
+      {
+        "number": 74,
+        "name": "المدثر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/074.mp3"
+      },
+      {
+        "number": 75,
+        "name": "القيامة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/075.mp3"
+      },
+      {
+        "number": 76,
+        "name": "الإنسان",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/076.mp3"
+      },
+      {
+        "number": 77,
+        "name": "المرسلات",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/077.mp3"
+      },
+      {
+        "number": 78,
+        "name": "النبأ",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/078.mp3"
+      },
+      {
+        "number": 79,
+        "name": "النازعات",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/079.mp3"
+      },
+      {
+        "number": 80,
+        "name": "عبس",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/080.mp3"
+      },
+      {
+        "number": 81,
+        "name": "التكوير",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/081.mp3"
+      },
+      {
+        "number": 82,
+        "name": "الانفطار",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/082.mp3"
+      },
+      {
+        "number": 83,
+        "name": "المطففين",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/083.mp3"
+      },
+      {
+        "number": 84,
+        "name": "الانشقاق",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/084.mp3"
+      },
+      {
+        "number": 85,
+        "name": "البروج",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/085.mp3"
+      },
+      {
+        "number": 86,
+        "name": "الطارق",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/086.mp3"
+      },
+      {
+        "number": 87,
+        "name": "الأعلى",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/087.mp3"
+      },
+      {
+        "number": 88,
+        "name": "الغاشية",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/088.mp3"
+      },
+      {
+        "number": 89,
+        "name": "الفجر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/089.mp3"
+      },
+      {
+        "number": 90,
+        "name": "البلد",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/090.mp3"
+      },
+      {
+        "number": 91,
+        "name": "الشمس",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/091.mp3"
+      },
+      {
+        "number": 92,
+        "name": "الليل",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/092.mp3"
+      },
+      {
+        "number": 93,
+        "name": "الضحى",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/093.mp3"
+      },
+      {
+        "number": 94,
+        "name": "الشرح",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/094.mp3"
+      },
+      {
+        "number": 95,
+        "name": "التين",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/095.mp3"
+      },
+      {
+        "number": 96,
+        "name": "العلق",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/096.mp3"
+      },
+      {
+        "number": 97,
+        "name": "القدر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/097.mp3"
+      },
+      {
+        "number": 98,
+        "name": "البينة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/098.mp3"
+      },
+      {
+        "number": 99,
+        "name": "الزلزلة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/099.mp3"
+      },
+      {
+        "number": 100,
+        "name": "العاديات",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/100.mp3"
+      },
+      {
+        "number": 101,
+        "name": "القارعة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/101.mp3"
+      },
+      {
+        "number": 102,
+        "name": "التكاثر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/102.mp3"
+      },
+      {
+        "number": 103,
+        "name": "العصر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/103.mp3"
+      },
+      {
+        "number": 104,
+        "name": "الهمزة",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/104.mp3"
+      },
+      {
+        "number": 105,
+        "name": "الفيل",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/105.mp3"
+      },
+      {
+        "number": 106,
+        "name": "قريش",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/106.mp3"
+      },
+      {
+        "number": 107,
+        "name": "الماعون",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/107.mp3"
+      },
+      {
+        "number": 108,
+        "name": "الكوثر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/108.mp3"
+      },
+      {
+        "number": 109,
+        "name": "الكافرون",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/109.mp3"
+      },
+      {
+        "number": 110,
+        "name": "النصر",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/110.mp3"
+      },
+      {
+        "number": 111,
+        "name": "المسد",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/111.mp3"
+      },
+      {
+        "number": 112,
+        "name": "الإخلاص",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/112.mp3"
+      },
+      {
+        "number": 113,
+        "name": "الفلق",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/113.mp3"
+      },
+      {
+        "number": 114,
+        "name": "الناس",
+        "url": "https://nooralquranapisghamdi.netlify.app/sghamdi/114.mp3"
+      }
+    ]
+  },
+  {
+    "id": "ar.lahidan",
+    "name": "محمد اللحيدان",
+    "baseUrl": "https://nooralquranapilahidan.netlify.app/lahidan",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/016.mp3"
+      },
+      {
+        "number": 17,
+        "name": "الإسراء",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/017.mp3"
+      },
+      {
+        "number": 18,
+        "name": "الكهف",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/018.mp3"
+      },
+      {
+        "number": 19,
+        "name": "مريم",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/019.mp3"
+      },
+      {
+        "number": 20,
+        "name": "طه",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/020.mp3"
+      },
+      {
+        "number": 21,
+        "name": "الأنبياء",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/021.mp3"
+      },
+      {
+        "number": 22,
+        "name": "الحج",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/022.mp3"
+      },
+      {
+        "number": 23,
+        "name": "المؤمنون",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/023.mp3"
+      },
+      {
+        "number": 24,
+        "name": "النور",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/024.mp3"
+      },
+      {
+        "number": 25,
+        "name": "الفرقان",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/025.mp3"
+      },
+      {
+        "number": 26,
+        "name": "الشعراء",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/026.mp3"
+      },
+      {
+        "number": 27,
+        "name": "النمل",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/027.mp3"
+      },
+      {
+        "number": 28,
+        "name": "القصص",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/028.mp3"
+      },
+      {
+        "number": 29,
+        "name": "العنكبوت",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/029.mp3"
+      },
+      {
+        "number": 30,
+        "name": "الروم",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/030.mp3"
+      },
+      {
+        "number": 31,
+        "name": "لقمان",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/031.mp3"
+      },
+      {
+        "number": 32,
+        "name": "السجدة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/032.mp3"
+      },
+      {
+        "number": 33,
+        "name": "الأحزاب",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/033.mp3"
+      },
+      {
+        "number": 34,
+        "name": "سبإ",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/034.mp3"
+      },
+      {
+        "number": 35,
+        "name": "فاطر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/035.mp3"
+      },
+      {
+        "number": 36,
+        "name": "يس",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/036.mp3"
+      },
+      {
+        "number": 37,
+        "name": "الصافات",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/037.mp3"
+      },
+      {
+        "number": 38,
+        "name": "ص",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/038.mp3"
+      },
+      {
+        "number": 39,
+        "name": "الزمر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/039.mp3"
+      },
+      {
+        "number": 40,
+        "name": "غافر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/040.mp3"
+      },
+      {
+        "number": 41,
+        "name": "فصلت",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/041.mp3"
+      },
+      {
+        "number": 42,
+        "name": "الشورى",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/042.mp3"
+      },
+      {
+        "number": 43,
+        "name": "الزخرف",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/043.mp3"
+      },
+      {
+        "number": 44,
+        "name": "الدخان",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/044.mp3"
+      },
+      {
+        "number": 45,
+        "name": "الجاثية",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/045.mp3"
+      },
+      {
+        "number": 46,
+        "name": "الأحقاف",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/046.mp3"
+      },
+      {
+        "number": 47,
+        "name": "محمد",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/047.mp3"
+      },
+      {
+        "number": 48,
+        "name": "الفتح",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/048.mp3"
+      },
+      {
+        "number": 49,
+        "name": "الحجرات",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/049.mp3"
+      },
+      {
+        "number": 50,
+        "name": "ق",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/050.mp3"
+      },
+      {
+        "number": 51,
+        "name": "الذاريات",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/051.mp3"
+      },
+      {
+        "number": 52,
+        "name": "الطور",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/052.mp3"
+      },
+      {
+        "number": 53,
+        "name": "النجم",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/053.mp3"
+      },
+      {
+        "number": 54,
+        "name": "القمر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/054.mp3"
+      },
+      {
+        "number": 55,
+        "name": "الرحمن",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/055.mp3"
+      },
+      {
+        "number": 56,
+        "name": "الواقعة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/056.mp3"
+      },
+      {
+        "number": 57,
+        "name": "الحديد",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/057.mp3"
+      },
+      {
+        "number": 58,
+        "name": "المجادلة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/058.mp3"
+      },
+      {
+        "number": 59,
+        "name": "الحشر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/059.mp3"
+      },
+      {
+        "number": 60,
+        "name": "الممتحنة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/060.mp3"
+      },
+      {
+        "number": 61,
+        "name": "الصف",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/061.mp3"
+      },
+      {
+        "number": 62,
+        "name": "الجمعة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/062.mp3"
+      },
+      {
+        "number": 63,
+        "name": "المنافقون",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/063.mp3"
+      },
+      {
+        "number": 64,
+        "name": "التغابن",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/064.mp3"
+      },
+      {
+        "number": 65,
+        "name": "الطلاق",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/065.mp3"
+      },
+      {
+        "number": 66,
+        "name": "التحريم",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/066.mp3"
+      },
+      {
+        "number": 67,
+        "name": "الملك",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/067.mp3"
+      },
+      {
+        "number": 68,
+        "name": "القلم",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/068.mp3"
+      },
+      {
+        "number": 69,
+        "name": "الحاقة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/069.mp3"
+      },
+      {
+        "number": 70,
+        "name": "المعارج",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/070.mp3"
+      },
+      {
+        "number": 71,
+        "name": "نوح",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/071.mp3"
+      },
+      {
+        "number": 72,
+        "name": "الجن",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/072.mp3"
+      },
+      {
+        "number": 73,
+        "name": "المزمل",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/073.mp3"
+      },
+      {
+        "number": 74,
+        "name": "المدثر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/074.mp3"
+      },
+      {
+        "number": 75,
+        "name": "القيامة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/075.mp3"
+      },
+      {
+        "number": 76,
+        "name": "الإنسان",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/076.mp3"
+      },
+      {
+        "number": 77,
+        "name": "المرسلات",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/077.mp3"
+      },
+      {
+        "number": 78,
+        "name": "النبأ",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/078.mp3"
+      },
+      {
+        "number": 79,
+        "name": "النازعات",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/079.mp3"
+      },
+      {
+        "number": 80,
+        "name": "عبس",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/080.mp3"
+      },
+      {
+        "number": 81,
+        "name": "التكوير",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/081.mp3"
+      },
+      {
+        "number": 82,
+        "name": "الانفطار",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/082.mp3"
+      },
+      {
+        "number": 83,
+        "name": "المطففين",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/083.mp3"
+      },
+      {
+        "number": 84,
+        "name": "الانشقاق",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/084.mp3"
+      },
+      {
+        "number": 85,
+        "name": "البروج",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/085.mp3"
+      },
+      {
+        "number": 86,
+        "name": "الطارق",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/086.mp3"
+      },
+      {
+        "number": 87,
+        "name": "الأعلى",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/087.mp3"
+      },
+      {
+        "number": 88,
+        "name": "الغاشية",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/088.mp3"
+      },
+      {
+        "number": 89,
+        "name": "الفجر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/089.mp3"
+      },
+      {
+        "number": 90,
+        "name": "البلد",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/090.mp3"
+      },
+      {
+        "number": 91,
+        "name": "الشمس",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/091.mp3"
+      },
+      {
+        "number": 92,
+        "name": "الليل",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/092.mp3"
+      },
+      {
+        "number": 93,
+        "name": "الضحى",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/093.mp3"
+      },
+      {
+        "number": 94,
+        "name": "الشرح",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/094.mp3"
+      },
+      {
+        "number": 95,
+        "name": "التين",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/095.mp3"
+      },
+      {
+        "number": 96,
+        "name": "العلق",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/096.mp3"
+      },
+      {
+        "number": 97,
+        "name": "القدر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/097.mp3"
+      },
+      {
+        "number": 98,
+        "name": "البينة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/098.mp3"
+      },
+      {
+        "number": 99,
+        "name": "الزلزلة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/099.mp3"
+      },
+      {
+        "number": 100,
+        "name": "العاديات",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/100.mp3"
+      },
+      {
+        "number": 101,
+        "name": "القارعة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/101.mp3"
+      },
+      {
+        "number": 102,
+        "name": "التكاثر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/102.mp3"
+      },
+      {
+        "number": 103,
+        "name": "العصر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/103.mp3"
+      },
+      {
+        "number": 104,
+        "name": "الهمزة",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/104.mp3"
+      },
+      {
+        "number": 105,
+        "name": "الفيل",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/105.mp3"
+      },
+      {
+        "number": 106,
+        "name": "قريش",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/106.mp3"
+      },
+      {
+        "number": 107,
+        "name": "الماعون",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/107.mp3"
+      },
+      {
+        "number": 108,
+        "name": "الكوثر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/108.mp3"
+      },
+      {
+        "number": 109,
+        "name": "الكافرون",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/109.mp3"
+      },
+      {
+        "number": 110,
+        "name": "النصر",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/110.mp3"
+      },
+      {
+        "number": 111,
+        "name": "المسد",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/111.mp3"
+      },
+      {
+        "number": 112,
+        "name": "الإخلاص",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/112.mp3"
+      },
+      {
+        "number": 113,
+        "name": "الفلق",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/113.mp3"
+      },
+      {
+        "number": 114,
+        "name": "الناس",
+        "url": "https://nooralquranapilahidan.netlify.app/lahidan/114.mp3"
+      }
+    ]
+  },
+  {
+    "id": "ar.mrayan",
+    "name": "محمد ريان",
+    "baseUrl": "https://nooralquranapimrayan.netlify.app/mrayan",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/016.mp3"
+      },
+      {
+        "number": 17,
+        "name": "الإسراء",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/017.mp3"
+      },
+      {
+        "number": 18,
+        "name": "الكهف",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/018.mp3"
+      },
+      {
+        "number": 19,
+        "name": "مريم",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/019.mp3"
+      },
+      {
+        "number": 20,
+        "name": "طه",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/020.mp3"
+      },
+      {
+        "number": 21,
+        "name": "الأنبياء",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/021.mp3"
+      },
+      {
+        "number": 22,
+        "name": "الحج",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/022.mp3"
+      },
+      {
+        "number": 23,
+        "name": "المؤمنون",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/023.mp3"
+      },
+      {
+        "number": 24,
+        "name": "النور",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/024.mp3"
+      },
+      {
+        "number": 25,
+        "name": "الفرقان",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/025.mp3"
+      },
+      {
+        "number": 26,
+        "name": "الشعراء",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/026.mp3"
+      },
+      {
+        "number": 27,
+        "name": "النمل",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/027.mp3"
+      },
+      {
+        "number": 28,
+        "name": "القصص",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/028.mp3"
+      },
+      {
+        "number": 29,
+        "name": "العنكبوت",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/029.mp3"
+      },
+      {
+        "number": 30,
+        "name": "الروم",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/030.mp3"
+      },
+      {
+        "number": 31,
+        "name": "لقمان",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/031.mp3"
+      },
+      {
+        "number": 32,
+        "name": "السجدة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/032.mp3"
+      },
+      {
+        "number": 33,
+        "name": "الأحزاب",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/033.mp3"
+      },
+      {
+        "number": 34,
+        "name": "سبإ",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/034.mp3"
+      },
+      {
+        "number": 35,
+        "name": "فاطر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/035.mp3"
+      },
+      {
+        "number": 36,
+        "name": "يس",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/036.mp3"
+      },
+      {
+        "number": 37,
+        "name": "الصافات",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/037.mp3"
+      },
+      {
+        "number": 38,
+        "name": "ص",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/038.mp3"
+      },
+      {
+        "number": 39,
+        "name": "الزمر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/039.mp3"
+      },
+      {
+        "number": 40,
+        "name": "غافر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/040.mp3"
+      },
+      {
+        "number": 41,
+        "name": "فصلت",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/041.mp3"
+      },
+      {
+        "number": 42,
+        "name": "الشورى",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/042.mp3"
+      },
+      {
+        "number": 43,
+        "name": "الزخرف",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/043.mp3"
+      },
+      {
+        "number": 44,
+        "name": "الدخان",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/044.mp3"
+      },
+      {
+        "number": 45,
+        "name": "الجاثية",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/045.mp3"
+      },
+      {
+        "number": 46,
+        "name": "الأحقاف",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/046.mp3"
+      },
+      {
+        "number": 47,
+        "name": "محمد",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/047.mp3"
+      },
+      {
+        "number": 48,
+        "name": "الفتح",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/048.mp3"
+      },
+      {
+        "number": 49,
+        "name": "الحجرات",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/049.mp3"
+      },
+      {
+        "number": 50,
+        "name": "ق",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/050.mp3"
+      },
+      {
+        "number": 51,
+        "name": "الذاريات",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/051.mp3"
+      },
+      {
+        "number": 52,
+        "name": "الطور",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/052.mp3"
+      },
+      {
+        "number": 53,
+        "name": "النجم",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/053.mp3"
+      },
+      {
+        "number": 54,
+        "name": "القمر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/054.mp3"
+      },
+      {
+        "number": 55,
+        "name": "الرحمن",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/055.mp3"
+      },
+      {
+        "number": 56,
+        "name": "الواقعة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/056.mp3"
+      },
+      {
+        "number": 57,
+        "name": "الحديد",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/057.mp3"
+      },
+      {
+        "number": 58,
+        "name": "المجادلة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/058.mp3"
+      },
+      {
+        "number": 59,
+        "name": "الحشر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/059.mp3"
+      },
+      {
+        "number": 60,
+        "name": "الممتحنة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/060.mp3"
+      },
+      {
+        "number": 61,
+        "name": "الصف",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/061.mp3"
+      },
+      {
+        "number": 62,
+        "name": "الجمعة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/062.mp3"
+      },
+      {
+        "number": 63,
+        "name": "المنافقون",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/063.mp3"
+      },
+      {
+        "number": 64,
+        "name": "التغابن",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/064.mp3"
+      },
+      {
+        "number": 65,
+        "name": "الطلاق",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/065.mp3"
+      },
+      {
+        "number": 66,
+        "name": "التحريم",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/066.mp3"
+      },
+      {
+        "number": 67,
+        "name": "الملك",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/067.mp3"
+      },
+      {
+        "number": 68,
+        "name": "القلم",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/068.mp3"
+      },
+      {
+        "number": 69,
+        "name": "الحاقة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/069.mp3"
+      },
+      {
+        "number": 70,
+        "name": "المعارج",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/070.mp3"
+      },
+      {
+        "number": 71,
+        "name": "نوح",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/071.mp3"
+      },
+      {
+        "number": 72,
+        "name": "الجن",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/072.mp3"
+      },
+      {
+        "number": 73,
+        "name": "المزمل",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/073.mp3"
+      },
+      {
+        "number": 74,
+        "name": "المدثر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/074.mp3"
+      },
+      {
+        "number": 75,
+        "name": "القيامة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/075.mp3"
+      },
+      {
+        "number": 76,
+        "name": "الإنسان",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/076.mp3"
+      },
+      {
+        "number": 77,
+        "name": "المرسلات",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/077.mp3"
+      },
+      {
+        "number": 78,
+        "name": "النبأ",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/078.mp3"
+      },
+      {
+        "number": 79,
+        "name": "النازعات",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/079.mp3"
+      },
+      {
+        "number": 80,
+        "name": "عبس",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/080.mp3"
+      },
+      {
+        "number": 81,
+        "name": "التكوير",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/081.mp3"
+      },
+      {
+        "number": 82,
+        "name": "الانفطار",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/082.mp3"
+      },
+      {
+        "number": 83,
+        "name": "المطففين",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/083.mp3"
+      },
+      {
+        "number": 84,
+        "name": "الانشقاق",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/084.mp3"
+      },
+      {
+        "number": 85,
+        "name": "البروج",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/085.mp3"
+      },
+      {
+        "number": 86,
+        "name": "الطارق",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/086.mp3"
+      },
+      {
+        "number": 87,
+        "name": "الأعلى",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/087.mp3"
+      },
+      {
+        "number": 88,
+        "name": "الغاشية",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/088.mp3"
+      },
+      {
+        "number": 89,
+        "name": "الفجر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/089.mp3"
+      },
+      {
+        "number": 90,
+        "name": "البلد",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/090.mp3"
+      },
+      {
+        "number": 91,
+        "name": "الشمس",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/091.mp3"
+      },
+      {
+        "number": 92,
+        "name": "الليل",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/092.mp3"
+      },
+      {
+        "number": 93,
+        "name": "الضحى",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/093.mp3"
+      },
+      {
+        "number": 94,
+        "name": "الشرح",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/094.mp3"
+      },
+      {
+        "number": 95,
+        "name": "التين",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/095.mp3"
+      },
+      {
+        "number": 96,
+        "name": "العلق",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/096.mp3"
+      },
+      {
+        "number": 97,
+        "name": "القدر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/097.mp3"
+      },
+      {
+        "number": 98,
+        "name": "البينة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/098.mp3"
+      },
+      {
+        "number": 99,
+        "name": "الزلزلة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/099.mp3"
+      },
+      {
+        "number": 100,
+        "name": "العاديات",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/100.mp3"
+      },
+      {
+        "number": 101,
+        "name": "القارعة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/101.mp3"
+      },
+      {
+        "number": 102,
+        "name": "التكاثر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/102.mp3"
+      },
+      {
+        "number": 103,
+        "name": "العصر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/103.mp3"
+      },
+      {
+        "number": 104,
+        "name": "الهمزة",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/104.mp3"
+      },
+      {
+        "number": 105,
+        "name": "الفيل",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/105.mp3"
+      },
+      {
+        "number": 106,
+        "name": "قريش",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/106.mp3"
+      },
+      {
+        "number": 107,
+        "name": "الماعون",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/107.mp3"
+      },
+      {
+        "number": 108,
+        "name": "الكوثر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/108.mp3"
+      },
+      {
+        "number": 109,
+        "name": "الكافرون",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/109.mp3"
+      },
+      {
+        "number": 110,
+        "name": "النصر",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/110.mp3"
+      },
+      {
+        "number": 111,
+        "name": "المسد",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/111.mp3"
+      },
+      {
+        "number": 112,
+        "name": "الإخلاص",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/112.mp3"
+      },
+      {
+        "number": 113,
+        "name": "الفلق",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/113.mp3"
+      },
+      {
+        "number": 114,
+        "name": "الناس",
+        "url": "https://nooralquranapimrayan.netlify.app/mrayan/114.mp3"
+      }
+    ]
+  },
+  {
+    "id": "ar.ajmy",
+    "name": "محمد ريان",
+    "baseUrl": "https://nooralquranapiajmy.netlify.app/ajmy",
+    "format": "mp3",
+    "pattern": "{num3}.mp3",
+    "surahs": [
+      {
+        "number": 1,
+        "name": "الفاتحة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/001.mp3"
+      },
+      {
+        "number": 2,
+        "name": "البقرة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/002.mp3"
+      },
+      {
+        "number": 3,
+        "name": "آل عمران",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/003.mp3"
+      },
+      {
+        "number": 4,
+        "name": "النساء",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/004.mp3"
+      },
+      {
+        "number": 5,
+        "name": "المائدة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/005.mp3"
+      },
+      {
+        "number": 6,
+        "name": "الأنعام",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/006.mp3"
+      },
+      {
+        "number": 7,
+        "name": "الأعراف",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/007.mp3"
+      },
+      {
+        "number": 8,
+        "name": "الأنفال",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/008.mp3"
+      },
+      {
+        "number": 9,
+        "name": "التوبة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/009.mp3"
+      },
+      {
+        "number": 10,
+        "name": "يونس",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/010.mp3"
+      },
+      {
+        "number": 11,
+        "name": "هود",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/011.mp3"
+      },
+      {
+        "number": 12,
+        "name": "يوسف",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/012.mp3"
+      },
+      {
+        "number": 13,
+        "name": "الرعد",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/013.mp3"
+      },
+      {
+        "number": 14,
+        "name": "إبراهيم",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/014.mp3"
+      },
+      {
+        "number": 15,
+        "name": "الحجر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/015.mp3"
+      },
+      {
+        "number": 16,
+        "name": "النحل",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/016.mp3"
+      },
+      {
+        "number": 17,
+        "name": "الإسراء",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/017.mp3"
+      },
+      {
+        "number": 18,
+        "name": "الكهف",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/018.mp3"
+      },
+      {
+        "number": 19,
+        "name": "مريم",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/019.mp3"
+      },
+      {
+        "number": 20,
+        "name": "طه",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/020.mp3"
+      },
+      {
+        "number": 21,
+        "name": "الأنبياء",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/021.mp3"
+      },
+      {
+        "number": 22,
+        "name": "الحج",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/022.mp3"
+      },
+      {
+        "number": 23,
+        "name": "المؤمنون",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/023.mp3"
+      },
+      {
+        "number": 24,
+        "name": "النور",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/024.mp3"
+      },
+      {
+        "number": 25,
+        "name": "الفرقان",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/025.mp3"
+      },
+      {
+        "number": 26,
+        "name": "الشعراء",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/026.mp3"
+      },
+      {
+        "number": 27,
+        "name": "النمل",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/027.mp3"
+      },
+      {
+        "number": 28,
+        "name": "القصص",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/028.mp3"
+      },
+      {
+        "number": 29,
+        "name": "العنكبوت",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/029.mp3"
+      },
+      {
+        "number": 30,
+        "name": "الروم",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/030.mp3"
+      },
+      {
+        "number": 31,
+        "name": "لقمان",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/031.mp3"
+      },
+      {
+        "number": 32,
+        "name": "السجدة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/032.mp3"
+      },
+      {
+        "number": 33,
+        "name": "الأحزاب",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/033.mp3"
+      },
+      {
+        "number": 34,
+        "name": "سبإ",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/034.mp3"
+      },
+      {
+        "number": 35,
+        "name": "فاطر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/035.mp3"
+      },
+      {
+        "number": 36,
+        "name": "يس",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/036.mp3"
+      },
+      {
+        "number": 37,
+        "name": "الصافات",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/037.mp3"
+      },
+      {
+        "number": 38,
+        "name": "ص",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/038.mp3"
+      },
+      {
+        "number": 39,
+        "name": "الزمر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/039.mp3"
+      },
+      {
+        "number": 40,
+        "name": "غافر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/040.mp3"
+      },
+      {
+        "number": 41,
+        "name": "فصلت",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/041.mp3"
+      },
+      {
+        "number": 42,
+        "name": "الشورى",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/042.mp3"
+      },
+      {
+        "number": 43,
+        "name": "الزخرف",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/043.mp3"
+      },
+      {
+        "number": 44,
+        "name": "الدخان",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/044.mp3"
+      },
+      {
+        "number": 45,
+        "name": "الجاثية",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/045.mp3"
+      },
+      {
+        "number": 46,
+        "name": "الأحقاف",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/046.mp3"
+      },
+      {
+        "number": 47,
+        "name": "محمد",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/047.mp3"
+      },
+      {
+        "number": 48,
+        "name": "الفتح",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/048.mp3"
+      },
+      {
+        "number": 49,
+        "name": "الحجرات",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/049.mp3"
+      },
+      {
+        "number": 50,
+        "name": "ق",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/050.mp3"
+      },
+      {
+        "number": 51,
+        "name": "الذاريات",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/051.mp3"
+      },
+      {
+        "number": 52,
+        "name": "الطور",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/052.mp3"
+      },
+      {
+        "number": 53,
+        "name": "النجم",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/053.mp3"
+      },
+      {
+        "number": 54,
+        "name": "القمر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/054.mp3"
+      },
+      {
+        "number": 55,
+        "name": "الرحمن",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/055.mp3"
+      },
+      {
+        "number": 56,
+        "name": "الواقعة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/056.mp3"
+      },
+      {
+        "number": 57,
+        "name": "الحديد",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/057.mp3"
+      },
+      {
+        "number": 58,
+        "name": "المجادلة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/058.mp3"
+      },
+      {
+        "number": 59,
+        "name": "الحشر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/059.mp3"
+      },
+      {
+        "number": 60,
+        "name": "الممتحنة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/060.mp3"
+      },
+      {
+        "number": 61,
+        "name": "الصف",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/061.mp3"
+      },
+      {
+        "number": 62,
+        "name": "الجمعة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/062.mp3"
+      },
+      {
+        "number": 63,
+        "name": "المنافقون",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/063.mp3"
+      },
+      {
+        "number": 64,
+        "name": "التغابن",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/064.mp3"
+      },
+      {
+        "number": 65,
+        "name": "الطلاق",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/065.mp3"
+      },
+      {
+        "number": 66,
+        "name": "التحريم",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/066.mp3"
+      },
+      {
+        "number": 67,
+        "name": "الملك",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/067.mp3"
+      },
+      {
+        "number": 68,
+        "name": "القلم",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/068.mp3"
+      },
+      {
+        "number": 69,
+        "name": "الحاقة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/069.mp3"
+      },
+      {
+        "number": 70,
+        "name": "المعارج",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/070.mp3"
+      },
+      {
+        "number": 71,
+        "name": "نوح",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/071.mp3"
+      },
+      {
+        "number": 72,
+        "name": "الجن",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/072.mp3"
+      },
+      {
+        "number": 73,
+        "name": "المزمل",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/073.mp3"
+      },
+      {
+        "number": 74,
+        "name": "المدثر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/074.mp3"
+      },
+      {
+        "number": 75,
+        "name": "القيامة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/075.mp3"
+      },
+      {
+        "number": 76,
+        "name": "الإنسان",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/076.mp3"
+      },
+      {
+        "number": 77,
+        "name": "المرسلات",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/077.mp3"
+      },
+      {
+        "number": 78,
+        "name": "النبأ",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/078.mp3"
+      },
+      {
+        "number": 79,
+        "name": "النازعات",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/079.mp3"
+      },
+      {
+        "number": 80,
+        "name": "عبس",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/080.mp3"
+      },
+      {
+        "number": 81,
+        "name": "التكوير",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/081.mp3"
+      },
+      {
+        "number": 82,
+        "name": "الانفطار",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/082.mp3"
+      },
+      {
+        "number": 83,
+        "name": "المطففين",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/083.mp3"
+      },
+      {
+        "number": 84,
+        "name": "الانشقاق",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/084.mp3"
+      },
+      {
+        "number": 85,
+        "name": "البروج",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/085.mp3"
+      },
+      {
+        "number": 86,
+        "name": "الطارق",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/086.mp3"
+      },
+      {
+        "number": 87,
+        "name": "الأعلى",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/087.mp3"
+      },
+      {
+        "number": 88,
+        "name": "الغاشية",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/088.mp3"
+      },
+      {
+        "number": 89,
+        "name": "الفجر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/089.mp3"
+      },
+      {
+        "number": 90,
+        "name": "البلد",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/090.mp3"
+      },
+      {
+        "number": 91,
+        "name": "الشمس",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/091.mp3"
+      },
+      {
+        "number": 92,
+        "name": "الليل",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/092.mp3"
+      },
+      {
+        "number": 93,
+        "name": "الضحى",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/093.mp3"
+      },
+      {
+        "number": 94,
+        "name": "الشرح",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/094.mp3"
+      },
+      {
+        "number": 95,
+        "name": "التين",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/095.mp3"
+      },
+      {
+        "number": 96,
+        "name": "العلق",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/096.mp3"
+      },
+      {
+        "number": 97,
+        "name": "القدر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/097.mp3"
+      },
+      {
+        "number": 98,
+        "name": "البينة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/098.mp3"
+      },
+      {
+        "number": 99,
+        "name": "الزلزلة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/099.mp3"
+      },
+      {
+        "number": 100,
+        "name": "العاديات",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/100.mp3"
+      },
+      {
+        "number": 101,
+        "name": "القارعة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/101.mp3"
+      },
+      {
+        "number": 102,
+        "name": "التكاثر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/102.mp3"
+      },
+      {
+        "number": 103,
+        "name": "العصر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/103.mp3"
+      },
+      {
+        "number": 104,
+        "name": "الهمزة",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/104.mp3"
+      },
+      {
+        "number": 105,
+        "name": "الفيل",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/105.mp3"
+      },
+      {
+        "number": 106,
+        "name": "قريش",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/106.mp3"
+      },
+      {
+        "number": 107,
+        "name": "الماعون",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/107.mp3"
+      },
+      {
+        "number": 108,
+        "name": "الكوثر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/108.mp3"
+      },
+      {
+        "number": 109,
+        "name": "الكافرون",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/109.mp3"
+      },
+      {
+        "number": 110,
+        "name": "النصر",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/110.mp3"
+      },
+      {
+        "number": 111,
+        "name": "المسد",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/111.mp3"
+      },
+      {
+        "number": 112,
+        "name": "الإخلاص",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/112.mp3"
+      },
+      {
+        "number": 113,
+        "name": "الفلق",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/113.mp3"
+      },
+      {
+        "number": 114,
+        "name": "الناس",
+        "url": "https://nooralquranapiajmy.netlify.app/ajmy/114.mp3"
+      }
+    ]
+  }
+]

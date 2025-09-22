@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "duaSabah",
+    "title": "دعاء الصباح",
+    "reciters": [
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "SayedMostafaMosawi",
+        "name": "السيد مصطفى الموسوي",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/SayedMostafaMosawi.mp3",
+        "avatar": "SayedMostafaMosawi"
+      },
+      {
+        "id": "SalehShaikh",
+        "name": "صالح الشيخ",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/SalehShaikh.mp3",
+        "avatar": "SalehShaikh"
+      },
+      {
+        "id": "MohsenFarhaman",
+        "name": "محسن فرهمند آزاد",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/MohsenFarhaman.mp3",
+        "avatar": "MohsenFarhaman"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "AmarKenani",
+        "name": "عمار الكناني",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/AmarKenani.mp3",
+        "avatar": "AmarKenani"
+      },
+      {
+        "id": "AliBoHamad",
+        "name": "علي بوحمد",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/AliBoHamad.mp3",
+        "avatar": "AliBoHamad"
+      },
+      {
+        "id": "MahdiSahwan",
+        "name": "مهدي سهوان",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/MahdiSahwan.mp3",
+        "avatar": "MahdiSahwan"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      },
+      {
+        "id": "SayedMahdiMenory",
+        "name": "السيد مهدي المنوري",
+        "url": "https://nooralanoorduapi.netlify.app/duaSabah/SayedMahdiMenory.mp3",
+        "avatar": "SayedMahdiMenory"
+      }
+    ]
+  },
+  {
+    "id": "duaAhd",
+    "title": "دعاء العهد",
+    "reciters": [
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "MahdiSamawati",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/MahdiSamawati.mp3",
+        "avatar": "MahdiSamawati"
+      },
+      {
+        "id": "MohsenFarhaman",
+        "name": "محسن فرهمند آزاد",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/MohsenFarhaman.mp3",
+        "avatar": "MohsenFarhaman"
+      },
+      {
+        "id": "SadiqAhngeran",
+        "name": "صادق اهنكران",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/SadiqAhngeran.mp3",
+        "avatar": "SadiqAhngeran"
+      },
+      {
+        "id": "SayedMostafaMosawi",
+        "name": "السيد مصطفى الموسوي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/SayedMostafaMosawi.mp3",
+        "avatar": "SayedMostafaMosawi"
+      },
+      {
+        "id": "SalehShaikh",
+        "name": "صالح الشيخ",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/SalehShaikh.mp3",
+        "avatar": "SalehShaikh"
+      },
+      {
+        "id": "HaidarKhafaji",
+        "name": "حيدر الخفاجي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/HaidarKhafaji.mp3",
+        "avatar": "HaidarKhafaji"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "AliBoHamad",
+        "name": "علي بوحمد",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/AliBoHamad.mp3",
+        "avatar": "AliBoHamad"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "AliMdlj",
+        "name": "علي المدلج",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhd/AliMdlj.mp3",
+        "avatar": "AliMdlj"
+      }
+    ]
+  },
+  {
+    "id": "duaKumail",
+    "title": "دعاء كميل",
+    "reciters": [
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "MahmoodKaremi",
+        "name": "محمود كريمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/MahmoodKaremi.mp3",
+        "avatar": "MahmoodKaremi"
+      },
+      {
+        "id": "MahdiSamawati",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/MahdiSamawati.mp3",
+        "avatar": "MahdiSamawati"
+      },
+      {
+        "id": "AblRaoofAnsari",
+        "name": "عبدالرؤوف الأنصاري",
+        "url": "https://nooralanoorduapi2.netlify.app/duaKumail/AblRaoofAnsari.mp3",
+        "avatar": "AblRaoofAnsari"
+      },
+      {
+        "id": "DawoodSalman",
+        "name": "داوود سلمان",
+        "url": "https://nooralanoorduapi2.netlify.app/duaKumail/DawoodSalman.mp3",
+        "avatar": "DawoodSalman"
+      },
+      {
+        "id": "SayedMostafaMosawi",
+        "name": "السيد مصطفى الموسوي",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/SayedMostafaMosawi.mp3",
+        "avatar": "SayedMostafaMosawi"
+      },
+      {
+        "id": "MohammedMeer",
+        "name": "محمد مير",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/MohammedMeer.mp3",
+        "avatar": "MohammedMeer"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "SadiqAhngeran",
+        "name": "صادق اهنكران",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/SadiqAhngeran.mp3",
+        "avatar": "SadiqAhngeran"
+      },
+      {
+        "id": "AliJufairy",
+        "name": "علي الجفيري",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/AliJufairy.mp3",
+        "avatar": "AliJufairy"
+      },
+      {
+        "id": "GahtanBdairy",
+        "name": "قحطان البديري",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/GahtanBdairy.mp3",
+        "avatar": "GahtanBdairy"
+      },
+      {
+        "id": "SalehDurazi",
+        "name": "صالح الدرازي",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/SalehDurazi.mp3",
+        "avatar": "SalehDurazi"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      },
+      {
+        "id": "AmarKenani",
+        "name": "عمار الكناني",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/AmarKenani.mp3",
+        "avatar": "AmarKenani"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "AliBoHamad",
+        "name": "علي بوحمد",
+        "url": "https://nooralanoorduapi.netlify.app/duaKumail/AliBoHamad.mp3",
+        "avatar": "AliBoHamad"
+      }
+    ]
+  },
+  {
+    "id": "duaabihamza",
+    "title": "دعاء أبي حمزة الثمالي",
+    "reciters": [
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "SayedMostafaMosawi",
+        "name": "السيد مصطفى الموسوي",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/SayedMostafaMosawi.mp3",
+        "avatar": "SayedMostafaMosawi"
+      },
+      {
+        "id": "AblRaoofAnsari",
+        "name": "عبدالرؤوف الأنصاري",
+        "url": "https://nooralanoorduapi2.netlify.app/duaabihamza/AblRaoofAnsari.mp3",
+        "avatar": "AblRaoofAnsari"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/duaabihamza/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "MahdiSamawati",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/MahdiSamawati.mp3",
+        "avatar": "MahdiSamawati"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      },
+      {
+        "id": "AmarKenani",
+        "name": "عمار الكناني",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/AmarKenani.mp3",
+        "avatar": "AmarKenani"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/AbdHay.mp3",
+        "avatar": "AbdHay"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaabihamza/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      }
+    ]
+  },
+  {
+    "id": "duaNudba",
+    "title": "دعاء الندبة",
+    "reciters": [
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "MahmoodKaremi",
+        "name": "محمود كريمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/MahmoodKaremi.mp3",
+        "avatar": "MahmoodKaremi"
+      },
+      {
+        "id": "MahdiSamawati",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/MahdiSamawati.mp3",
+        "avatar": "MahdiSamawati"
+      },
+      {
+        "id": "DawoodSalman",
+        "name": "داوود سلمان",
+        "url": "https://nooralanoorduapi2.netlify.app/duaNudba/DawoodSalman.mp3",
+        "avatar": "DawoodSalman"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/duaNudba/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "SayedMostafaMosawi",
+        "name": "السيد مصطفى الموسوي",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/SayedMostafaMosawi.mp3",
+        "avatar": "SayedMostafaMosawi"
+      },
+      {
+        "id": "HussainDawood",
+        "name": "حسين داوود",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/HussainDawood.mp3",
+        "avatar": "HussainDawood"
+      },
+      {
+        "id": "HassanNowroz",
+        "name": "حسن نوروز",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/HassanNowroz.mp3",
+        "avatar": "HassanNowroz"
+      },
+      {
+        "id": "MohsenFarhaman",
+        "name": "محسن فرهمند آزاد",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/MohsenFarhaman.mp3",
+        "avatar": "MohsenFarhaman"
+      },
+      {
+        "id": "AliJufairy",
+        "name": "علي الجفيري",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/AliJufairy.mp3",
+        "avatar": "AliJufairy"
+      },
+      {
+        "id": "AblRaoofAnsari",
+        "name": "عبدالرؤوف الأنصاري",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/AblRaoofAnsari.mp3",
+        "avatar": "AblRaoofAnsari"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaNudba/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      }
+    ]
+  },
+  {
+    "id": "duaTawasul",
+    "title": "دعاء التوسل",
+    "reciters": [
+      {
+        "id": "duaTawasul",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaTawasul/MahdiSamawati.mp3",
+        "avatar": "duaTawasul"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaTawasul/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaTawasul/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "AliBoHamad",
+        "name": "علي بوحمد",
+        "url": "https://nooralanoorduapi.netlify.app/duaTawasul/AliBoHamad.mp3",
+        "avatar": "AliBoHamad"
+      },
+      {
+        "id": "MohsenFarhaman",
+        "name": "محسن فرهمند آزاد",
+        "url": "https://nooralanoorduapi.netlify.app/duaTawasul/MohsenFarhaman.mp3",
+        "avatar": "MohsenFarhaman"
+      },
+      {
+        "id": "SayedMohamedSafi",
+        "name": "سيد محمد الصافي",
+        "url": "https://nooralanoorduapi.netlify.app/duaTawasul/SayedMohamedSafi.mp3",
+        "avatar": "SayedMohamedSafi"
+      }
+    ]
+  },
+  {
+    "id": "duaAhlThogor",
+    "title": "دعاء أهل الثغور",
+    "reciters": [
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhlThogor/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhlThogor/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhlThogor/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaAhlThogor/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      }
+    ]
+  },
+  {
+    "id": "duaJawshanSageer",
+    "title": "دعاء الجوشن الصغير ",
+    "reciters": [
+      {
+        "id": "MahdiMerdamad",
+        "name": "مهدي ميرداماد",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanSageer/MahdiMerdamad.mp3",
+        "avatar": "MahdiMerdamad"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/duaJawshanSageer/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanSageer/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanSageer/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanSageer/AbdHay.mp3",
+        "avatar": "AbdHay"
+      }
+    ]
+  },
+  {
+    "id": "duaJawshanKabeer",
+    "title": "دعاء الجوشن الكبير ",
+    "reciters": [
+      {
+        "id": "MahdiMerdamad",
+        "name": "مهدي ميرداماد",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/MahdiMerdamad.mp3",
+        "avatar": "MahdiMerdamad"
+      },
+      {
+        "id": "SalehShaikh",
+        "name": "صالح الشيخ",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/SalehShaikh.mp3",
+        "avatar": "SalehShaikh"
+      },
+      {
+        "id": "MohsenFarhaman",
+        "name": "محسن فرهمند آزاد",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/MohsenFarhaman.mp3",
+        "avatar": "MohsenFarhaman"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/duaJawshanKabeer/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      },
+      {
+        "id": "AliMdlj",
+        "name": "علي المدلج",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/AliMdlj.mp3",
+        "avatar": "AliMdlj"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "AliBoHamad",
+        "name": "علي بوحمد",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/AliBoHamad.mp3",
+        "avatar": "AliBoHamad"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi.netlify.app/duaJawshanKabeer/AbdHay.mp3",
+        "avatar": "AbdHay"
+      }
+    ]
+  },
+  {
+    "id": "duaSemat",
+    "title": "دعاء السمات  ",
+    "reciters": [
+      {
+        "id": "MahdiMedamad",
+        "name": "مهدي ميرداماد",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/MahdiMedamad.mp3",
+        "avatar": "MahdiMedamad"
+      },
+      {
+        "id": "duaTawasul",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/MahdiSamawati.mp3",
+        "avatar": "duaTawasul"
+      },
+      {
+        "id": "SalehShaikh",
+        "name": "صالح الشيخ",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/SalehShaikh.mp3",
+        "avatar": "SalehShaikh"
+      },
+      {
+        "id": "MohammedMeer",
+        "name": "محمد مير",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/MohammedMeer.mp3",
+        "avatar": "MohammedMeer"
+      },
+      {
+        "id": "MohsenFarhaman",
+        "name": "محسن فرهمند آزاد",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/MohsenFarhaman.mp3",
+        "avatar": "MohsenFarhaman"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/AbdHay.mp3",
+        "avatar": "AbdHay"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaSemat/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      }
+    ]
+  },
+  {
+    "id": "duaMujeer",
+    "title": "دعاء المجير",
+    "reciters": [
+      {
+        "id": "MahmoodKaremi",
+        "name": "محمود كريمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/MahmoodKaremi.mp3",
+        "avatar": "MahmoodKaremi"
+      },
+      {
+        "id": "DawoodSalman",
+        "name": "داوود سلمان",
+        "url": "https://nooralanoorduapi2.netlify.app/duaMujeer/DawoodSalman.mp3",
+        "avatar": "DawoodSalman"
+      },
+      {
+        "id": "AblRaoofAnsari",
+        "name": "عبدالرؤوف الأنصاري",
+        "url": "https://nooralanoorduapi2.netlify.app/duaMujeer/AblRaoofAnsari.mp3",
+        "avatar": "AblRaoofAnsari"
+      },
+      {
+        "id": "SayedMostafaMosawi",
+        "name": "السيد مصطفى الموسوي",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/SayedMostafaMosawi.mp3",
+        "avatar": "SayedMostafaMosawi"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      },
+      {
+        "id": "AliJufairy",
+        "name": "علي الجفيري",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/AliJufairy.mp3",
+        "avatar": "AliJufairy"
+      },
+      {
+        "id": "SalehShaikh",
+        "name": "صالح الشيخ",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/SalehShaikh.mp3",
+        "avatar": "SalehShaikh"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      },
+      {
+        "id": "duaTawasul",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/MahdiSamawati.mp3",
+        "avatar": "duaTawasul"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaMujeer/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      }
+    ]
+  },
+  {
+    "id": "duaMakarem",
+    "title": "دعاء مكارم الأخلاق",
+    "reciters": [
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi.netlify.app/duaMakarem/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi.netlify.app/duaMakarem/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      }
+    ]
+  },
+  {
+    "id": "duaIftitah",
+    "title": "دعاء الافتتاح",
+    "reciters": [
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "SayedMostafaMosawi",
+        "name": "السيد مصطفى الموسوي",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/SayedMostafaMosawi.mp3",
+        "avatar": "SayedMostafaMosawi"
+      },
+      {
+        "id": "duaTawasul",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/MahdiSamawati.mp3",
+        "avatar": "duaTawasul"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/duaIftitah/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "MohammedMeer",
+        "name": "محمد مير",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/MohammedMeer.mp3",
+        "avatar": "MohammedMeer"
+      },
+      {
+        "id": "MahmoodKaremi",
+        "name": "محمود كريمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/MahmoodKaremi.mp3",
+        "avatar": "MahmoodKaremi"
+      },
+      {
+        "id": "MohsenFarhaman",
+        "name": "محسن فرهمند آزاد",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/MohsenFarhaman.mp3",
+        "avatar": "MohsenFarhaman"
+      },
+      {
+        "id": "GahtanBdairy",
+        "name": "قحطان البديري",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/GahtanBdairy.mp3",
+        "avatar": "GahtanBdairy"
+      },
+      {
+        "id": "MahdiSahwan",
+        "name": "مهدي سهوان",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/MahdiSahwan.mp3",
+        "avatar": "MahdiSahwan"
+      },
+      {
+        "id": "SalehShaikh",
+        "name": "صالح الشيخ",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/SalehShaikh.mp3",
+        "avatar": "SalehShaikh"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/AbdHay.mp3",
+        "avatar": "AbdHay"
+      },
+      {
+        "id": "AliMdlj",
+        "name": "علي المدلج",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/AliMdlj.mp3",
+        "avatar": "AliMdlj"
+      },
+      {
+        "id": "AliJufairy",
+        "name": "علي الجفيري",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/AliJufairy.mp3",
+        "avatar": "AliJufairy"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "MaythamTammar",
+        "name": "ميثم التمار",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/MaythamTammar.mp3",
+        "avatar": "MaythamTammar"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      },
+      {
+        "id": "AmarKenani",
+        "name": "عمار الكناني",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/AmarKenani.mp3",
+        "avatar": "AmarKenani"
+      },
+      {
+        "id": "AliBoHamad",
+        "name": "علي بوحمد",
+        "url": "https://nooralanoorduapi.netlify.app/duaIftitah/AliBoHamad.mp3",
+        "avatar": "AliBoHamad"
+      }
+    ]
+  },
+  {
+    "id": "duaBaha",
+    "title": "دعاء البهاء",
+    "reciters": [
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "duaTawasul",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/MahdiSamawati.mp3",
+        "avatar": "duaTawasul"
+      },
+      {
+        "id": "SalehShaikh",
+        "name": "صالح الشيخ",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/SalehShaikh.mp3",
+        "avatar": "SalehShaikh"
+      },
+      {
+        "id": "AliJufairy",
+        "name": "علي الجفيري",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/AliJufairy.mp3",
+        "avatar": "AliJufairy"
+      },
+      {
+        "id": "MohsenFarhaman",
+        "name": "محسن فرهمند آزاد",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/MohsenFarhaman.mp3",
+        "avatar": "MohsenFarhaman"
+      },
+      {
+        "id": "BassemKarbalae",
+        "name": "باسم الكربلائي",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/BassemKarbalae.mp3",
+        "avatar": "BassemKarbalae"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "AmarKenani",
+        "name": "عمار الكناني",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/AmarKenani.mp3",
+        "avatar": "AmarKenani"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/duaBaha/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      }
+    ]
+  },
+  {
+    "id": "hadeethKesaa",
+    "title": "حديث الكساء",
+    "reciters": [
+      {
+        "id": "duaTawasul",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi.netlify.app/hadeethKesaa/MahdiSamawati.mp3",
+        "avatar": "duaTawasul"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi.netlify.app/hadeethKesaa/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi.netlify.app/hadeethKesaa/AbdHay.mp3",
+        "avatar": "AbdHay"
+      },
+      {
+        "id": "AliBoHamad",
+        "name": "علي بوحمد",
+        "url": "https://nooralanoorduapi.netlify.app/hadeethKesaa/AliBoHamad.mp3",
+        "avatar": "AliBoHamad"
+      },
+      {
+        "id": "AmerKadumi",
+        "name": "عامر الكاظمي",
+        "url": "https://nooralanoorduapi.netlify.app/hadeethKesaa/AmerKadumi.mp3",
+        "avatar": "AmerKadumi"
+      }
+    ]
+  },
+  {
+    "id": "duaAshrat",
+    "title": "دعاء العشرات",
+    "reciters": [
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/duaAshrat/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi2.netlify.app/duaAshrat/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      }
+    ]
+  },
+  {
+    "id": "duaTawba",
+    "title": "دعاء التوبة",
+    "reciters": [
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi2.netlify.app/duaTawba/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/duaTawba/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi2.netlify.app/duaTawba/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi2.netlify.app/duaTawba/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi2.netlify.app/duaTawba/AbdHay.mp3",
+        "avatar": "AbdHay"
+      }
+    ]
+  },
+  {
+    "id": "munajatAmeer",
+    "title": "مناجاة أمير المؤمنين في مسجد الكوفة",
+    "reciters": [
+      {
+        "id": "MahdiSamawati",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi2.netlify.app/munajatAmeer/MahdiSamawati.mp3",
+        "avatar": "MahdiSamawati"
+      },
+      {
+        "id": "SayedMostafaMosawi",
+        "name": "السيد مصطفى الموسوي",
+        "url": "https://nooralanoorduapi2.netlify.app/munajatAmeer/SayedMostafaMosawi.mp3",
+        "avatar": "SayedMostafaMosawi"
+      },
+      {
+        "id": "SadiqAhngeran",
+        "name": "صادق اهنكران",
+        "url": "https://nooralanoorduapi2.netlify.app/munajatAmeer/SadiqAhngeran.mp3",
+        "avatar": "SadiqAhngeran"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi2.netlify.app/munajatAmeer/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi2.netlify.app/munajatAmeer/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi2.netlify.app/munajatAmeer/AbdHay.mp3",
+        "avatar": "AbdHay"
+      }
+    ]
+  },
+  {
+    "id": "zeyaratAshora",
+    "title": "زيارة عاشوراء",
+    "reciters": [
+      {
+        "id": "MahdiSamawati",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratAshora/MahdiSamawati.mp3",
+        "avatar": "MahdiSamawati"
+      },
+      {
+        "id": "SalehShaikh",
+        "name": "صالح الشيخ",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratAshora/SalehShaikh.mp3",
+        "avatar": "SalehShaikh"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratAshora/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "AmarKenani",
+        "name": "عمار الكناني",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratAshora/AmarKenani.mp3",
+        "avatar": "AmarKenani"
+      },
+      {
+        "id": "AliHamadi",
+        "name": "علي حمادي",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratAshora/AliHamadi.mp3",
+        "avatar": "AliHamadi"
+      }
+    ]
+  },
+  {
+    "id": "zeyaratHussain",
+    "title": "زيارة الامام الحسين",
+    "reciters": [
+      {
+        "id": "SayedMohamedHashemi",
+        "name": "السيد محمد الهاشمي",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratHussain/SayedMohamedHashemi.mp3",
+        "avatar": "SayedMohamedHashemi"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratHussain/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      },
+      {
+        "id": "AbdHay",
+        "name": "عبدالحي قمبر",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratHussain/AbdHay.mp3",
+        "avatar": "AbdHay"
+      }
+    ]
+  },
+  {
+    "id": "zeyaratNahiya",
+    "title": "زيارة الناحية المقدسة",
+    "reciters": [
+      {
+        "id": "MahdiSamawati",
+        "name": "مهدي سماواتي",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratNahiya/MahdiSamawati.mp3",
+        "avatar": "MahdiSamawati"
+      },
+      {
+        "id": "HussainGareeb",
+        "name": "الشهيد حسين غريب",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratNahiya/HussainGareeb.mp3",
+        "avatar": "HussainGareeb"
+      },
+      {
+        "id": "AliJufairy",
+        "name": "علي الجفيري",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratNahiya/AliJufairy.mp3",
+        "avatar": "AliJufairy"
+      },
+      {
+        "id": "MurtadaGuresh",
+        "name": "مرتضى قريش",
+        "url": "https://nooralanoorduapi2.netlify.app/zeyaratNahiya/MurtadaGuresh.mp3",
+        "avatar": "MurtadaGuresh"
+      }
+    ]
+  }
+]
